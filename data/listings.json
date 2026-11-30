@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T13:50:50.107941+00:00",
+  "generated_at": "2026-11-30T22:37:34.506480+00:00",
   "listings": [
     {
       "district": null,
@@ -176,7 +176,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.619967+00:00",
+      "last_seen": "2026-11-30T22:36:38.428904+00:00",
       "regional_candidate": false
     },
     {
@@ -356,7 +356,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.160835+00:00",
+      "last_seen": "2026-11-30T22:36:36.074181+00:00",
       "regional_candidate": true
     },
     {
@@ -533,7 +533,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.292004+00:00",
+      "last_seen": "2026-11-30T22:36:36.637153+00:00",
       "regional_candidate": false
     },
     {
@@ -710,7 +710,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.159179+00:00",
+      "last_seen": "2026-11-30T22:36:39.491184+00:00",
       "regional_candidate": false
     },
     {
@@ -889,7 +889,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.858425+00:00",
+      "last_seen": "2026-11-30T22:36:36.538027+00:00",
       "regional_candidate": false
     },
     {
@@ -1066,7 +1066,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.563138+00:00",
+      "last_seen": "2026-11-30T22:36:41.517774+00:00",
       "regional_candidate": false
     },
     {
@@ -1252,7 +1252,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.651172+00:00",
+      "last_seen": "2026-11-30T22:36:35.975647+00:00",
       "regional_candidate": false
     },
     {
@@ -1438,7 +1438,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.489887+00:00",
+      "last_seen": "2026-11-30T22:36:36.286816+00:00",
       "regional_candidate": false
     },
     {
@@ -1615,7 +1615,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.465032+00:00",
+      "last_seen": "2026-11-30T22:36:39.732147+00:00",
       "regional_candidate": false
     },
     {
@@ -1801,7 +1801,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.598566+00:00",
+      "last_seen": "2026-11-30T22:36:35.646501+00:00",
       "regional_candidate": false
     },
     {
@@ -1978,7 +1978,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.143530+00:00",
+      "last_seen": "2026-11-30T22:36:36.582653+00:00",
       "regional_candidate": false
     },
     {
@@ -2155,7 +2155,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.531628+00:00",
+      "last_seen": "2026-11-30T22:36:40.920982+00:00",
       "regional_candidate": false
     },
     {
@@ -2332,7 +2332,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.155703+00:00",
+      "last_seen": "2026-11-30T22:36:43.568734+00:00",
       "regional_candidate": false
     },
     {
@@ -2509,7 +2509,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.761555+00:00",
+      "last_seen": "2026-11-30T22:36:37.254719+00:00",
       "regional_candidate": false
     },
     {
@@ -2868,7 +2868,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.440400+00:00",
+      "last_seen": "2026-11-30T22:36:37.674533+00:00",
       "regional_candidate": false
     },
     {
@@ -3045,7 +3045,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.780662+00:00",
+      "last_seen": "2026-11-30T22:36:42.797062+00:00",
       "regional_candidate": false
     },
     {
@@ -3225,7 +3225,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.141841+00:00",
+      "last_seen": "2026-11-30T22:36:41.841553+00:00",
       "regional_candidate": true
     },
     {
@@ -3402,7 +3402,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.622190+00:00",
+      "last_seen": "2026-11-30T22:36:35.659532+00:00",
       "regional_candidate": false
     },
     {
@@ -3579,7 +3579,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.327311+00:00",
+      "last_seen": "2026-11-30T22:36:40.240991+00:00",
       "regional_candidate": false
     },
     {
@@ -3756,7 +3756,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.191980+00:00",
+      "last_seen": "2026-11-30T22:36:39.507066+00:00",
       "regional_candidate": false
     },
     {
@@ -3933,7 +3933,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.987601+00:00",
+      "last_seen": "2026-11-30T22:36:41.748858+00:00",
       "regional_candidate": false
     },
     {
@@ -4110,7 +4110,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.343686+00:00",
+      "last_seen": "2026-11-30T22:36:41.377074+00:00",
       "regional_candidate": false
     },
     {
@@ -4287,7 +4287,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.386309+00:00",
+      "last_seen": "2026-11-30T22:36:37.635128+00:00",
       "regional_candidate": false
     },
     {
@@ -4464,7 +4464,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.359995+00:00",
+      "last_seen": "2026-11-30T22:36:41.960244+00:00",
       "regional_candidate": true
     },
     {
@@ -4641,7 +4641,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.548839+00:00",
+      "last_seen": "2026-11-30T22:36:39.780060+00:00",
       "regional_candidate": false
     },
     {
@@ -4818,7 +4818,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.134243+00:00",
+      "last_seen": "2026-11-30T22:36:40.689896+00:00",
       "regional_candidate": false
     },
     {
@@ -4995,7 +4995,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.594761+00:00",
+      "last_seen": "2026-11-30T22:36:35.947610+00:00",
       "regional_candidate": false
     },
     {
@@ -5172,7 +5172,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.804505+00:00",
+      "last_seen": "2026-11-30T22:36:42.810125+00:00",
       "regional_candidate": false
     },
     {
@@ -5356,7 +5356,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.321272+00:00",
+      "last_seen": "2026-11-30T22:36:36.178421+00:00",
       "regional_candidate": false
     },
     {
@@ -5533,7 +5533,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.926885+00:00",
+      "last_seen": "2026-11-30T22:36:41.719301+00:00",
       "regional_candidate": false
     },
     {
@@ -5710,7 +5710,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.804369+00:00",
+      "last_seen": "2026-11-30T22:36:37.890272+00:00",
       "regional_candidate": false
     },
     {
@@ -5887,7 +5887,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.768944+00:00",
+      "last_seen": "2026-11-30T22:36:43.351738+00:00",
       "regional_candidate": false
     },
     {
@@ -6064,7 +6064,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.600615+00:00",
+      "last_seen": "2026-11-30T22:36:43.255886+00:00",
       "regional_candidate": false
     },
     {
@@ -6241,7 +6241,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.382265+00:00",
+      "last_seen": "2026-11-30T22:36:43.709507+00:00",
       "regional_candidate": false
     },
     {
@@ -6418,7 +6418,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.915064+00:00",
+      "last_seen": "2026-11-30T22:36:37.963559+00:00",
       "regional_candidate": false
     },
     {
@@ -6595,7 +6595,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.735513+00:00",
+      "last_seen": "2026-11-30T22:36:40.458470+00:00",
       "regional_candidate": false
     },
     {
@@ -6772,7 +6772,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.485237+00:00",
+      "last_seen": "2026-11-30T22:36:41.462153+00:00",
       "regional_candidate": false
     },
     {
@@ -6952,7 +6952,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.900666+00:00",
+      "last_seen": "2026-11-30T22:36:39.980837+00:00",
       "regional_candidate": true
     },
     {
@@ -7129,7 +7129,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.071757+00:00",
+      "last_seen": "2026-11-30T22:36:42.389390+00:00",
       "regional_candidate": true
     },
     {
@@ -7306,7 +7306,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.218235+00:00",
+      "last_seen": "2026-11-30T22:36:43.596065+00:00",
       "regional_candidate": false
     },
     {
@@ -7483,7 +7483,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.025921+00:00",
+      "last_seen": "2026-11-30T22:36:41.199734+00:00",
       "regional_candidate": false
     },
     {
@@ -7660,7 +7660,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.011565+00:00",
+      "last_seen": "2026-11-30T22:36:41.762168+00:00",
       "regional_candidate": false
     },
     {
@@ -7839,7 +7839,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.440411+00:00",
+      "last_seen": "2026-11-30T22:36:35.932228+00:00",
       "regional_candidate": false
     },
     {
@@ -8016,7 +8016,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.037816+00:00",
+      "last_seen": "2026-11-30T22:36:42.959050+00:00",
       "regional_candidate": false
     },
     {
@@ -8193,7 +8193,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.686537+00:00",
+      "last_seen": "2026-11-30T22:36:43.300541+00:00",
       "regional_candidate": false
     },
     {
@@ -8370,7 +8370,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.290171+00:00",
+      "last_seen": "2026-11-30T22:36:38.197930+00:00",
       "regional_candidate": false
     },
     {
@@ -8725,7 +8725,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.930508+00:00",
+      "last_seen": "2026-11-30T22:36:36.568666+00:00",
       "regional_candidate": false
     },
     {
@@ -8902,7 +8902,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.049130+00:00",
+      "last_seen": "2026-11-30T22:36:42.375834+00:00",
       "regional_candidate": false
     },
     {
@@ -9079,7 +9079,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.786640+00:00",
+      "last_seen": "2026-11-30T22:36:39.922047+00:00",
       "regional_candidate": false
     },
     {
@@ -9258,7 +9258,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.808063+00:00",
+      "last_seen": "2026-11-30T22:36:36.506016+00:00",
       "regional_candidate": false
     },
     {
@@ -9435,7 +9435,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.887711+00:00",
+      "last_seen": "2026-11-30T22:36:39.258379+00:00",
       "regional_candidate": false
     },
     {
@@ -9612,7 +9612,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.198405+00:00",
+      "last_seen": "2026-11-30T22:36:41.868642+00:00",
       "regional_candidate": true
     },
     {
@@ -9789,7 +9789,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.910898+00:00",
+      "last_seen": "2026-11-30T22:36:39.273736+00:00",
       "regional_candidate": false
     },
     {
@@ -10124,7 +10124,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.882454+00:00",
+      "last_seen": "2026-11-30T22:36:38.609526+00:00",
       "regional_candidate": true
     },
     {
@@ -10301,7 +10301,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.442526+00:00",
+      "last_seen": "2026-11-30T22:36:40.301536+00:00",
       "regional_candidate": false
     },
     {
@@ -10478,7 +10478,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.572473+00:00",
+      "last_seen": "2026-11-30T22:36:36.736918+00:00",
       "regional_candidate": false
     },
     {
@@ -10664,7 +10664,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.162157+00:00",
+      "last_seen": "2026-11-30T22:36:35.861196+00:00",
       "regional_candidate": false
     },
     {
@@ -11021,7 +11021,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.077244+00:00",
+      "last_seen": "2026-11-30T22:36:38.746043+00:00",
       "regional_candidate": false
     },
     {
@@ -11198,7 +11198,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.615246+00:00",
+      "last_seen": "2026-11-30T22:36:41.549335+00:00",
       "regional_candidate": false
     },
     {
@@ -11375,7 +11375,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.547641+00:00",
+      "last_seen": "2026-11-30T22:36:38.358840+00:00",
       "regional_candidate": false
     },
     {
@@ -11552,7 +11552,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.193524+00:00",
+      "last_seen": "2026-11-30T22:36:43.582382+00:00",
       "regional_candidate": false
     },
     {
@@ -11729,7 +11729,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.270222+00:00",
+      "last_seen": "2026-11-30T22:36:43.626649+00:00",
       "regional_candidate": false
     },
     {
@@ -11906,7 +11906,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.127400+00:00",
+      "last_seen": "2026-11-30T22:36:41.241074+00:00",
       "regional_candidate": false
     },
     {
@@ -12083,7 +12083,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.890263+00:00",
+      "last_seen": "2026-11-30T22:36:37.947566+00:00",
       "regional_candidate": false
     },
     {
@@ -12260,7 +12260,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.675963+00:00",
+      "last_seen": "2026-11-30T22:36:39.858806+00:00",
       "regional_candidate": false
     },
     {
@@ -12446,7 +12446,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.890103+00:00",
+      "last_seen": "2026-11-30T22:36:36.003385+00:00",
       "regional_candidate": false
     },
     {
@@ -12623,7 +12623,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.788802+00:00",
+      "last_seen": "2026-11-30T22:36:40.490590+00:00",
       "regional_candidate": false
     },
     {
@@ -12800,7 +12800,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.431446+00:00",
+      "last_seen": "2026-11-30T22:36:42.597042+00:00",
       "regional_candidate": false
     },
     {
@@ -12977,7 +12977,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.483452+00:00",
+      "last_seen": "2026-11-30T22:36:38.996473+00:00",
       "regional_candidate": false
     },
     {
@@ -13154,7 +13154,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.012623+00:00",
+      "last_seen": "2026-11-30T22:36:42.937190+00:00",
       "regional_candidate": false
     },
     {
@@ -13331,7 +13331,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.154430+00:00",
+      "last_seen": "2026-11-30T22:36:43.000886+00:00",
       "regional_candidate": false
     },
     {
@@ -13510,7 +13510,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.423530+00:00",
+      "last_seen": "2026-11-30T22:36:36.665384+00:00",
       "regional_candidate": false
     },
     {
@@ -13687,7 +13687,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.574054+00:00",
+      "last_seen": "2026-11-30T22:36:39.794056+00:00",
       "regional_candidate": false
     },
     {
@@ -13864,7 +13864,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.967706+00:00",
+      "last_seen": "2026-11-30T22:36:37.397253+00:00",
       "regional_candidate": false
     },
     {
@@ -14041,7 +14041,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.135358+00:00",
+      "last_seen": "2026-11-30T22:36:39.473917+00:00",
       "regional_candidate": false
     },
     {
@@ -14218,7 +14218,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.093654+00:00",
+      "last_seen": "2026-11-30T22:36:41.227542+00:00",
       "regional_candidate": false
     },
     {
@@ -14572,7 +14572,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.153747+00:00",
+      "last_seen": "2026-11-30T22:36:38.798340+00:00",
       "regional_candidate": false
     },
     {
@@ -14749,7 +14749,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.296439+00:00",
+      "last_seen": "2026-11-30T22:36:37.060464+00:00",
       "regional_candidate": false
     },
     {
@@ -14926,7 +14926,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.549762+00:00",
+      "last_seen": "2026-11-30T22:36:42.071065+00:00",
       "regional_candidate": false
     },
     {
@@ -15103,7 +15103,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.593955+00:00",
+      "last_seen": "2026-11-30T22:36:40.950069+00:00",
       "regional_candidate": false
     },
     {
@@ -15280,7 +15280,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.620364+00:00",
+      "last_seen": "2026-11-30T22:36:40.963760+00:00",
       "regional_candidate": false
     },
     {
@@ -15460,7 +15460,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.084645+00:00",
+      "last_seen": "2026-11-30T22:36:36.026418+00:00",
       "regional_candidate": true
     },
     {
@@ -15637,7 +15637,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.194049+00:00",
+      "last_seen": "2026-11-30T22:36:38.121942+00:00",
       "regional_candidate": false
     },
     {
@@ -15814,7 +15814,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.529029+00:00",
+      "last_seen": "2026-11-30T22:36:37.731476+00:00",
       "regional_candidate": false
     },
     {
@@ -15991,7 +15991,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.573476+00:00",
+      "last_seen": "2026-11-30T22:36:38.388559+00:00",
       "regional_candidate": false
     },
     {
@@ -16168,7 +16168,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.221008+00:00",
+      "last_seen": "2026-11-30T22:36:36.101961+00:00",
       "regional_candidate": false
     },
     {
@@ -16348,7 +16348,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.778995+00:00",
+      "last_seen": "2026-11-30T22:36:39.193566+00:00",
       "regional_candidate": true
     },
     {
@@ -16525,7 +16525,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.077733+00:00",
+      "last_seen": "2026-11-30T22:36:43.517933+00:00",
       "regional_candidate": false
     },
     {
@@ -16702,7 +16702,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.548156+00:00",
+      "last_seen": "2026-11-30T22:36:43.218610+00:00",
       "regional_candidate": false
     },
     {
@@ -16879,7 +16879,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.273450+00:00",
+      "last_seen": "2026-11-30T22:36:40.204326+00:00",
       "regional_candidate": false
     },
     {
@@ -17056,7 +17056,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.631355+00:00",
+      "last_seen": "2026-11-30T22:36:42.126559+00:00",
       "regional_candidate": false
     },
     {
@@ -17233,7 +17233,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.933929+00:00",
+      "last_seen": "2026-11-30T22:36:39.287685+00:00",
       "regional_candidate": false
     },
     {
@@ -17413,7 +17413,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.117858+00:00",
+      "last_seen": "2026-11-30T22:36:41.826565+00:00",
       "regional_candidate": true
     },
     {
@@ -17590,7 +17590,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.269638+00:00",
+      "last_seen": "2026-11-30T22:36:37.044323+00:00",
       "regional_candidate": false
     },
     {
@@ -17767,7 +17767,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.085366+00:00",
+      "last_seen": "2026-11-30T22:36:41.811179+00:00",
       "regional_candidate": false
     },
     {
@@ -17944,7 +17944,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.140829+00:00",
+      "last_seen": "2026-11-30T22:36:42.427818+00:00",
       "regional_candidate": false
     },
     {
@@ -18121,7 +18121,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.359567+00:00",
+      "last_seen": "2026-11-30T22:36:37.094601+00:00",
       "regional_candidate": false
     },
     {
@@ -18298,7 +18298,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.825319+00:00",
+      "last_seen": "2026-11-30T22:36:40.504535+00:00",
       "regional_candidate": false
     },
     {
@@ -18475,7 +18475,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.898352+00:00",
+      "last_seen": "2026-11-30T22:36:36.554387+00:00",
       "regional_candidate": false
     },
     {
@@ -18652,7 +18652,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.650076+00:00",
+      "last_seen": "2026-11-30T22:36:39.845339+00:00",
       "regional_candidate": false
     },
     {
@@ -18829,7 +18829,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.673323+00:00",
+      "last_seen": "2026-11-30T22:36:41.003160+00:00",
       "regional_candidate": false
     },
     {
@@ -19006,7 +19006,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.725094+00:00",
+      "last_seen": "2026-11-30T22:36:37.845394+00:00",
       "regional_candidate": false
     },
     {
@@ -19183,7 +19183,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.704436+00:00",
+      "last_seen": "2026-11-30T22:36:38.484296+00:00",
       "regional_candidate": false
     },
     {
@@ -19360,7 +19360,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.056597+00:00",
+      "last_seen": "2026-11-30T22:36:39.392728+00:00",
       "regional_candidate": false
     },
     {
@@ -19537,7 +19537,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.915527+00:00",
+      "last_seen": "2026-11-30T22:36:37.359103+00:00",
       "regional_candidate": false
     },
     {
@@ -19714,7 +19714,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.389181+00:00",
+      "last_seen": "2026-11-30T22:36:35.890704+00:00",
       "regional_candidate": false
     },
     {
@@ -19891,7 +19891,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.170624+00:00",
+      "last_seen": "2026-11-30T22:36:38.106746+00:00",
       "regional_candidate": false
     },
     {
@@ -20068,7 +20068,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.001015+00:00",
+      "last_seen": "2026-11-30T22:36:39.346937+00:00",
       "regional_candidate": false
     },
     {
@@ -20245,7 +20245,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.401938+00:00",
+      "last_seen": "2026-11-30T22:36:38.950228+00:00",
       "regional_candidate": false
     },
     {
@@ -20422,7 +20422,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.597735+00:00",
+      "last_seen": "2026-11-30T22:36:38.408442+00:00",
       "regional_candidate": false
     },
     {
@@ -20599,7 +20599,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.096262+00:00",
+      "last_seen": "2026-11-30T22:36:42.403458+00:00",
       "regional_candidate": true
     },
     {
@@ -20776,7 +20776,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.425570+00:00",
+      "last_seen": "2026-11-30T22:36:38.287332+00:00",
       "regional_candidate": false
     },
     {
@@ -20953,7 +20953,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.935055+00:00",
+      "last_seen": "2026-11-30T22:36:40.577320+00:00",
       "regional_candidate": false
     },
     {
@@ -21132,7 +21132,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.496799+00:00",
+      "last_seen": "2026-11-30T22:36:36.678917+00:00",
       "regional_candidate": false
     },
     {
@@ -21309,7 +21309,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.168972+00:00",
+      "last_seen": "2026-11-30T22:36:36.607606+00:00",
       "regional_candidate": false
     },
     {
@@ -21495,7 +21495,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.776392+00:00",
+      "last_seen": "2026-11-30T22:36:36.784361+00:00",
       "regional_candidate": false
     },
     {
@@ -21672,7 +21672,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.742011+00:00",
+      "last_seen": "2026-11-30T22:36:41.030943+00:00",
       "regional_candidate": false
     },
     {
@@ -21849,7 +21849,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.160427+00:00",
+      "last_seen": "2026-11-30T22:36:40.703273+00:00",
       "regional_candidate": false
     },
     {
@@ -22026,7 +22026,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.125707+00:00",
+      "last_seen": "2026-11-30T22:36:40.111231+00:00",
       "regional_candidate": false
     },
     {
@@ -22203,7 +22203,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.567720+00:00",
+      "last_seen": "2026-11-30T22:36:39.041658+00:00",
       "regional_candidate": false
     },
     {
@@ -22535,7 +22535,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.808464+00:00",
+      "last_seen": "2026-11-30T22:36:35.730689+00:00",
       "regional_candidate": false
     },
     {
@@ -22714,7 +22714,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.078990+00:00",
+      "last_seen": "2026-11-30T22:36:36.975333+00:00",
       "regional_candidate": false
     },
     {
@@ -22891,7 +22891,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.548552+00:00",
+      "last_seen": "2026-11-30T22:36:36.722665+00:00",
       "regional_candidate": false
     },
     {
@@ -23068,7 +23068,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.238385+00:00",
+      "last_seen": "2026-11-30T22:36:38.856255+00:00",
       "regional_candidate": false
     },
     {
@@ -23245,7 +23245,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.243012+00:00",
+      "last_seen": "2026-11-30T22:36:38.166607+00:00",
       "regional_candidate": false
     },
     {
@@ -23422,7 +23422,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.178573+00:00",
+      "last_seen": "2026-11-30T22:36:41.272396+00:00",
       "regional_candidate": false
     },
     {
@@ -23599,7 +23599,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.690876+00:00",
+      "last_seen": "2026-11-30T22:36:42.156545+00:00",
       "regional_candidate": true
     },
     {
@@ -23776,7 +23776,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.195702+00:00",
+      "last_seen": "2026-11-30T22:36:40.717332+00:00",
       "regional_candidate": false
     },
     {
@@ -23953,7 +23953,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.763077+00:00",
+      "last_seen": "2026-11-30T22:36:40.475489+00:00",
       "regional_candidate": false
     },
     {
@@ -24130,7 +24130,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.036872+00:00",
+      "last_seen": "2026-11-30T22:36:41.775808+00:00",
       "regional_candidate": false
     },
     {
@@ -24334,7 +24334,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.169041+00:00",
+      "last_seen": "2026-11-30T22:36:37.028442+00:00",
       "regional_candidate": false
     },
     {
@@ -24666,7 +24666,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.604106+00:00",
+      "last_seen": "2026-11-30T22:36:42.698236+00:00",
       "regional_candidate": false
     },
     {
@@ -25173,7 +25173,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.315455+00:00",
+      "last_seen": "2026-11-30T22:36:38.212551+00:00",
       "regional_candidate": false
     },
     {
@@ -25350,7 +25350,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.433633+00:00",
+      "last_seen": "2026-11-30T22:36:43.162818+00:00",
       "regional_candidate": false
     },
     {
@@ -25527,7 +25527,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.645386+00:00",
+      "last_seen": "2026-11-30T22:36:40.415720+00:00",
       "regional_candidate": false
     },
     {
@@ -25881,7 +25881,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.854460+00:00",
+      "last_seen": "2026-11-30T22:36:42.260033+00:00",
       "regional_candidate": false
     },
     {
@@ -26058,7 +26058,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.222288+00:00",
+      "last_seen": "2026-11-30T22:36:41.881947+00:00",
       "regional_candidate": false
     },
     {
@@ -26238,7 +26238,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.270519+00:00",
+      "last_seen": "2026-11-30T22:36:39.586313+00:00",
       "regional_candidate": true
     },
     {
@@ -26415,7 +26415,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.820783+00:00",
+      "last_seen": "2026-11-30T22:36:41.667451+00:00",
       "regional_candidate": false
     },
     {
@@ -26592,7 +26592,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.423784+00:00",
+      "last_seen": "2026-11-30T22:36:41.430773+00:00",
       "regional_candidate": false
     },
     {
@@ -26769,7 +26769,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.941569+00:00",
+      "last_seen": "2026-11-30T22:36:36.885482+00:00",
       "regional_candidate": false
     },
     {
@@ -26946,7 +26946,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.489643+00:00",
+      "last_seen": "2026-11-30T22:36:39.748905+00:00",
       "regional_candidate": false
     },
     {
@@ -27123,7 +27123,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.752299+00:00",
+      "last_seen": "2026-11-30T22:36:38.528492+00:00",
       "regional_candidate": false
     },
     {
@@ -27477,7 +27477,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.372258+00:00",
+      "last_seen": "2026-11-30T22:36:40.816524+00:00",
       "regional_candidate": false
     },
     {
@@ -27654,7 +27654,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.953885+00:00",
+      "last_seen": "2026-11-30T22:36:40.010147+00:00",
       "regional_candidate": false
     },
     {
@@ -28019,7 +28019,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.464612+00:00",
+      "last_seen": "2026-11-30T22:36:37.179108+00:00",
       "regional_candidate": false
     },
     {
@@ -28196,7 +28196,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.811155+00:00",
+      "last_seen": "2026-11-30T22:36:37.296367+00:00",
       "regional_candidate": false
     },
     {
@@ -28373,7 +28373,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.102614+00:00",
+      "last_seen": "2026-11-30T22:36:38.763623+00:00",
       "regional_candidate": false
     },
     {
@@ -28553,7 +28553,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.867948+00:00",
+      "last_seen": "2026-11-30T22:36:39.967528+00:00",
       "regional_candidate": true
     },
     {
@@ -28730,7 +28730,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.188835+00:00",
+      "last_seen": "2026-11-30T22:36:38.814167+00:00",
       "regional_candidate": false
     },
     {
@@ -28907,7 +28907,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.320830+00:00",
+      "last_seen": "2026-11-30T22:36:39.622157+00:00",
       "regional_candidate": false
     },
     {
@@ -29084,7 +29084,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.271135+00:00",
+      "last_seen": "2026-11-30T22:36:36.142073+00:00",
       "regional_candidate": false
     },
     {
@@ -29261,7 +29261,186 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.323163+00:00",
+      "last_seen": "2026-11-30T22:36:37.077909+00:00",
+      "regional_candidate": false
+    },
+    {
+      "district": null,
+      "settlement": "Ростов-на-Дону",
+      "address": "Ростов-на-Дону, пер Урана, д. 2, корп. 1",
+      "price": 86500000.0,
+      "area": 887.5,
+      "monthly_rent": 787100.0,
+      "tenant_name": "х5 Пятерочка",
+      "tenant_type": "Продуктовый магазин",
+      "active_tenant": null,
+      "payments_confirmed": null,
+      "contract": null,
+      "contract_months": null,
+      "indexation": null,
+      "condition": null,
+      "floor": null,
+      "separate_entrance": null,
+      "wet_point": null,
+      "ventilation": null,
+      "power": null,
+      "repair": null,
+      "communications": null,
+      "legal_clear": null,
+      "traffic": null,
+      "tenant_tenure_months": null,
+      "termination_terms": null,
+      "closure_risk": null,
+      "location_dependency": null,
+      "coordinates": null,
+      "coordinate_source": null,
+      "geo_accuracy": null,
+      "published_at": null,
+      "transaction_costs": null,
+      "vacancy_months": null,
+      "verification_evidence": null,
+      "title": "Продам готовый арендный бизнес, 887,5 м²",
+      "sources": [
+        {
+          "name": "АРР",
+          "url": "https://arrpro.ru/objects/getbyid.php?external_id=1e72a56a-5150-4596-8fdf-1d55903caeda"
+        }
+      ],
+      "description": "Объект из публичной витрины арендного бизнеса АРР. Цена, площадь и аренда — заявления источника. Платежи и договор независимо не проверены.",
+      "photos": [
+        "https://cdn-1.arrpro.ru/resize_cache/3892652/2c107a00918f3abd1df8e303f56adfc3/iblock/1d9/1d9df89bbd825cff2706284d88d033c2/1d1b02ebfc1557cf4dc7fa8301f85663.jpg"
+      ],
+      "price_claims": [
+        {
+          "location": "АРР",
+          "source_url": "https://arrpro.ru/objects/getbyid.php?external_id=1e72a56a-5150-4596-8fdf-1d55903caeda",
+          "value": 86500000.0
+        }
+      ],
+      "annual_costs": {},
+      "price_conflict": false,
+      "price_per_sqm": 97464.78873239437,
+      "id": "4882bd9ee0f2a201d746",
+      "verification": "review",
+      "distance_km": null,
+      "geo_status": "unknown",
+      "finance": {
+        "annual_rent": 9445200.0,
+        "gross_yield": 10.919306358381503,
+        "payback_years": 9.158090882141193,
+        "net_yield": null,
+        "net_payback_years": null,
+        "scenarios": [
+          {
+            "name": "Оптимистичный",
+            "income": 8972940.0,
+            "payback": 9.640095665411783,
+            "vacancy_months": 0,
+            "expenses": 472260.0,
+            "assumed": true,
+            "yield": 10.373341040462428
+          },
+          {
+            "name": "Базовый",
+            "income": 7713580.0,
+            "payback": 11.43826861198043,
+            "vacancy_months": 1,
+            "expenses": 944520.0,
+            "assumed": true,
+            "yield": 8.742581888246628
+          },
+          {
+            "name": "Консервативный",
+            "income": 6454220.0,
+            "payback": 13.804146744300628,
+            "vacancy_months": 2,
+            "expenses": 1416780.0,
+            "assumed": true,
+            "yield": 7.244200011223974
+          }
+        ],
+        "scenario_note": "Условные оценки: простой 0/1/2 мес.; неизвестные годовые расходы заменены общим резервом 5/10/15% валовой аренды; расходы на сделку 0/2/3% цены, если неизвестны. Известные значения всегда сохраняются. Индексация и рост цены не предполагаются."
+      },
+      "score": 28,
+      "score_breakdown": [
+        {
+          "factor": "Валовая доходность",
+          "points": 10.9,
+          "max": 15,
+          "reason": "До 15 баллов: 1 балл за 1% годовых, валовый показатель"
+        },
+        {
+          "factor": "Простая окупаемость",
+          "points": 12,
+          "max": 15,
+          "reason": "15 до 9 лет; 12 до 10; 6 до 12"
+        },
+        {
+          "factor": "Надёжность аренды",
+          "points": 0,
+          "max": 15,
+          "reason": "Нужны подтверждённые платежи и действующий арендатор; бренд ПВЗ не гарантирует надёжность оператора"
+        },
+        {
+          "factor": "Договор",
+          "points": 0,
+          "max": 10,
+          "reason": "10 за подтверждённый срок от 36 месяцев; иначе 5 за договор"
+        },
+        {
+          "factor": "Индексация",
+          "points": 0,
+          "max": 5,
+          "reason": "Только подтверждённая ежегодная индексация"
+        },
+        {
+          "factor": "Расположение",
+          "points": 0,
+          "max": 5,
+          "reason": "Подтверждённый трафик / жилой массив"
+        },
+        {
+          "factor": "Расстояние",
+          "points": 0,
+          "max": 10,
+          "reason": "10 до 30 км; 7 до 100; 3 до 200"
+        },
+        {
+          "factor": "Состояние",
+          "points": 0,
+          "max": 5,
+          "reason": "По 1 баллу за пять подтверждённых характеристик"
+        },
+        {
+          "factor": "Полнота данных",
+          "points": 5,
+          "max": 10,
+          "reason": "По 1 баллу за каждое из 10 основных полей"
+        },
+        {
+          "factor": "Цена относительно рынка",
+          "points": 0,
+          "max": 10,
+          "reason": "Нет проверенной сопоставимой выборки — баллы не начисляются"
+        }
+      ],
+      "score_version": 1,
+      "score_note": "Экспертная эвристика. Сумма факторов 28; предел для текущего статуса 39. Без координат исключён из географического рейтинга.",
+      "first_seen": "2026-11-30T22:36:35.456506+00:00",
+      "primary_price_claims": [],
+      "history": [
+        {
+          "at": "2026-11-30T22:36:35.456506+00:00",
+          "event": "observed",
+          "source": "АРР",
+          "price": 86500000.0,
+          "monthly_rent": 787100.0,
+          "contract_months": null,
+          "indexation": null
+        }
+      ],
+      "source_observations": [],
+      "last_seen": "2026-11-30T22:36:35.456506+00:00",
       "regional_candidate": false
     },
     {
@@ -29447,7 +29626,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.619528+00:00",
+      "last_seen": "2026-11-30T22:36:35.962147+00:00",
       "regional_candidate": false
     },
     {
@@ -29633,7 +29812,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.897842+00:00",
+      "last_seen": "2026-11-30T22:36:35.775668+00:00",
       "regional_candidate": false
     },
     {
@@ -29810,7 +29989,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.991721+00:00",
+      "last_seen": "2026-11-30T22:36:38.686328+00:00",
       "regional_candidate": false
     },
     {
@@ -29987,7 +30166,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.798843+00:00",
+      "last_seen": "2026-11-30T22:36:38.564069+00:00",
       "regional_candidate": false
     },
     {
@@ -30164,7 +30343,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.615607+00:00",
+      "last_seen": "2026-11-30T22:36:39.082612+00:00",
       "regional_candidate": false
     },
     {
@@ -30341,7 +30520,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.343724+00:00",
+      "last_seen": "2026-11-30T22:36:42.548939+00:00",
       "regional_candidate": false
     },
     {
@@ -30518,7 +30697,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.407691+00:00",
+      "last_seen": "2026-11-30T22:36:43.140784+00:00",
       "regional_candidate": false
     },
     {
@@ -30695,7 +30874,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.052164+00:00",
+      "last_seen": "2026-11-30T22:36:38.720914+00:00",
       "regional_candidate": false
     },
     {
@@ -30872,7 +31051,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.415014+00:00",
+      "last_seen": "2026-11-30T22:36:39.682900+00:00",
       "regional_candidate": false
     },
     {
@@ -31049,7 +31228,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.330697+00:00",
+      "last_seen": "2026-11-30T22:36:41.947082+00:00",
       "regional_candidate": true
     },
     {
@@ -31226,7 +31405,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.127033+00:00",
+      "last_seen": "2026-11-30T22:36:42.987796+00:00",
       "regional_candidate": false
     },
     {
@@ -31403,7 +31582,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.700171+00:00",
+      "last_seen": "2026-11-30T22:36:37.829735+00:00",
       "regional_candidate": false
     },
     {
@@ -31580,7 +31759,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.376309+00:00",
+      "last_seen": "2026-11-30T22:36:39.662051+00:00",
       "regional_candidate": false
     },
     {
@@ -31921,7 +32100,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.399263+00:00",
+      "last_seen": "2026-11-30T22:36:40.830210+00:00",
       "regional_candidate": false
     },
     {
@@ -32098,7 +32277,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.979273+00:00",
+      "last_seen": "2026-11-30T22:36:39.332071+00:00",
       "regional_candidate": false
     },
     {
@@ -32275,7 +32454,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.296206+00:00",
+      "last_seen": "2026-11-30T22:36:39.605780+00:00",
       "regional_candidate": false
     },
     {
@@ -32452,7 +32631,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.254542+00:00",
+      "last_seen": "2026-11-30T22:36:41.331537+00:00",
       "regional_candidate": false
     },
     {
@@ -32629,7 +32808,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.729164+00:00",
+      "last_seen": "2026-11-30T22:36:38.511442+00:00",
       "regional_candidate": false
     },
     {
@@ -32806,7 +32985,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.025470+00:00",
+      "last_seen": "2026-11-30T22:36:40.622609+00:00",
       "regional_candidate": false
     },
     {
@@ -32985,7 +33164,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.603606+00:00",
+      "last_seen": "2026-11-30T22:36:36.371659+00:00",
       "regional_candidate": false
     },
     {
@@ -33162,7 +33341,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.108338+00:00",
+      "last_seen": "2026-11-30T22:36:38.077793+00:00",
       "regional_candidate": false
     },
     {
@@ -33339,7 +33518,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.767880+00:00",
+      "last_seen": "2026-11-30T22:36:41.044570+00:00",
       "regional_candidate": false
     },
     {
@@ -33516,7 +33695,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.231211+00:00",
+      "last_seen": "2026-11-30T22:36:43.051283+00:00",
       "regional_candidate": false
     },
     {
@@ -33695,7 +33874,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.414997+00:00",
+      "last_seen": "2026-11-30T22:36:35.906591+00:00",
       "regional_candidate": false
     },
     {
@@ -33872,7 +34051,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.657458+00:00",
+      "last_seen": "2026-11-30T22:36:42.141532+00:00",
       "regional_candidate": false
     },
     {
@@ -34049,7 +34228,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.202734+00:00",
+      "last_seen": "2026-11-30T22:36:41.299810+00:00",
       "regional_candidate": false
     },
     {
@@ -34226,7 +34405,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.381700+00:00",
+      "last_seen": "2026-11-30T22:36:43.127100+00:00",
       "regional_candidate": false
     },
     {
@@ -34403,7 +34582,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.559971+00:00",
+      "last_seen": "2026-11-30T22:36:37.747223+00:00",
       "regional_candidate": false
     },
     {
@@ -34580,7 +34759,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.523481+00:00",
+      "last_seen": "2026-11-30T22:36:43.205465+00:00",
       "regional_candidate": false
     },
     {
@@ -34757,7 +34936,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.822629+00:00",
+      "last_seen": "2026-11-30T22:36:38.579817+00:00",
       "regional_candidate": false
     },
     {
@@ -34934,7 +35113,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.852522+00:00",
+      "last_seen": "2026-11-30T22:36:40.518225+00:00",
       "regional_candidate": false
     },
     {
@@ -35288,7 +35467,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.063550+00:00",
+      "last_seen": "2026-11-30T22:36:42.973864+00:00",
       "regional_candidate": false
     },
     {
@@ -35620,7 +35799,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.451658+00:00",
+      "last_seen": "2026-11-30T22:36:40.867331+00:00",
       "regional_candidate": false
     },
     {
@@ -35797,7 +35976,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.759596+00:00",
+      "last_seen": "2026-11-30T22:36:41.638129+00:00",
       "regional_candidate": false
     },
     {
@@ -35974,7 +36153,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.696409+00:00",
+      "last_seen": "2026-11-30T22:36:42.751462+00:00",
       "regional_candidate": false
     },
     {
@@ -36151,7 +36330,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.267464+00:00",
+      "last_seen": "2026-11-30T22:36:36.623331+00:00",
       "regional_candidate": false
     },
     {
@@ -36328,7 +36507,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.236227+00:00",
+      "last_seen": "2026-11-30T22:36:42.475134+00:00",
       "regional_candidate": false
     },
     {
@@ -36505,7 +36684,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.699812+00:00",
+      "last_seen": "2026-11-30T22:36:41.017436+00:00",
       "regional_candidate": false
     },
     {
@@ -36682,7 +36861,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.206008+00:00",
+      "last_seen": "2026-11-30T22:36:37.545577+00:00",
       "regional_candidate": false
     },
     {
@@ -36862,7 +37041,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.196028+00:00",
+      "last_seen": "2026-11-30T22:36:36.088121+00:00",
       "regional_candidate": true
     },
     {
@@ -37039,7 +37218,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.662224+00:00",
+      "last_seen": "2026-11-30T22:36:43.287194+00:00",
       "regional_candidate": false
     },
     {
@@ -37216,7 +37395,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.730569+00:00",
+      "last_seen": "2026-11-30T22:36:39.150900+00:00",
       "regional_candidate": false
     },
     {
@@ -37393,7 +37572,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.082560+00:00",
+      "last_seen": "2026-11-30T22:36:38.062471+00:00",
       "regional_candidate": false
     },
     {
@@ -37723,7 +37902,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.288726+00:00",
+      "last_seen": "2026-11-30T22:36:38.888962+00:00",
       "regional_candidate": false
     },
     {
@@ -37900,7 +38079,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.426261+00:00",
+      "last_seen": "2026-11-30T22:36:40.844359+00:00",
       "regional_candidate": false
     },
     {
@@ -38077,7 +38256,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.711406+00:00",
+      "last_seen": "2026-11-30T22:36:39.872661+00:00",
       "regional_candidate": false
     },
     {
@@ -38254,7 +38433,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.568006+00:00",
+      "last_seen": "2026-11-30T22:36:40.936269+00:00",
       "regional_candidate": false
     },
     {
@@ -38431,7 +38610,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.130522+00:00",
+      "last_seen": "2026-11-30T22:36:43.554754+00:00",
       "regional_candidate": false
     },
     {
@@ -38608,7 +38787,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.108913+00:00",
+      "last_seen": "2026-11-30T22:36:40.675854+00:00",
       "regional_candidate": false
     },
     {
@@ -38785,7 +38964,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.336335+00:00",
+      "last_seen": "2026-11-30T22:36:37.591073+00:00",
       "regional_candidate": false
     },
     {
@@ -38973,7 +39152,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.079193+00:00",
+      "last_seen": "2026-11-30T22:36:37.458948+00:00",
       "regional_candidate": false
     },
     {
@@ -39152,7 +39331,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.243688+00:00",
+      "last_seen": "2026-11-30T22:36:35.546536+00:00",
       "regional_candidate": false
     },
     {
@@ -39329,7 +39508,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.861567+00:00",
+      "last_seen": "2026-11-30T22:36:35.760749+00:00",
       "regional_candidate": false
     },
     {
@@ -39506,7 +39685,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.174335+00:00",
+      "last_seen": "2026-11-30T22:36:41.855372+00:00",
       "regional_candidate": false
     },
     {
@@ -39692,7 +39871,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.410664+00:00",
+      "last_seen": "2026-11-30T22:36:36.224303+00:00",
       "regional_candidate": false
     },
     {
@@ -39871,7 +40050,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.953306+00:00",
+      "last_seen": "2026-11-30T22:36:35.813317+00:00",
       "regional_candidate": false
     },
     {
@@ -40048,7 +40227,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.962798+00:00",
+      "last_seen": "2026-11-30T22:36:43.460846+00:00",
       "regional_candidate": false
     },
     {
@@ -40212,7 +40391,8 @@
       ],
       "source_observations": [],
       "last_seen": "2026-11-30T13:48:49.090452+00:00",
-      "regional_candidate": true
+      "regional_candidate": true,
+      "source_fetched_at": "2026-11-30T13:48:49.090452+00:00"
     },
     {
       "district": null,
@@ -40388,7 +40568,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.640241+00:00",
+      "last_seen": "2026-11-30T22:36:36.752156+00:00",
       "regional_candidate": false
     },
     {
@@ -40565,7 +40745,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.194845+00:00",
+      "last_seen": "2026-11-30T22:36:42.460522+00:00",
       "regional_candidate": false
     },
     {
@@ -40897,7 +41077,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.297232+00:00",
+      "last_seen": "2026-11-30T22:36:41.933539+00:00",
       "regional_candidate": false
     },
     {
@@ -41083,7 +41263,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.318213+00:00",
+      "last_seen": "2026-11-30T22:36:36.651632+00:00",
       "regional_candidate": false
     },
     {
@@ -41260,7 +41440,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.180416+00:00",
+      "last_seen": "2026-11-30T22:36:40.155641+00:00",
       "regional_candidate": false
     },
     {
@@ -41437,7 +41617,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.625858+00:00",
+      "last_seen": "2026-11-30T22:36:39.831116+00:00",
       "regional_candidate": false
     },
     {
@@ -41601,7 +41781,8 @@
       ],
       "source_observations": [],
       "last_seen": "2026-11-30T13:49:01.070463+00:00",
-      "regional_candidate": true
+      "regional_candidate": true,
+      "source_fetched_at": "2026-11-30T13:49:01.070463+00:00"
     },
     {
       "district": null,
@@ -41777,7 +41958,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.003507+00:00",
+      "last_seen": "2026-11-30T22:36:38.008280+00:00",
       "regional_candidate": false
     },
     {
@@ -41954,7 +42135,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.370985+00:00",
+      "last_seen": "2026-11-30T22:36:42.566800+00:00",
       "regional_candidate": false
     },
     {
@@ -42131,7 +42312,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.835156+00:00",
+      "last_seen": "2026-11-30T22:36:37.312899+00:00",
       "regional_candidate": false
     },
     {
@@ -42308,7 +42489,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.592493+00:00",
+      "last_seen": "2026-11-30T22:36:39.055910+00:00",
       "regional_candidate": false
     },
     {
@@ -42640,7 +42821,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.856648+00:00",
+      "last_seen": "2026-11-30T22:36:38.595088+00:00",
       "regional_candidate": false
     },
     {
@@ -42817,7 +42998,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.953670+00:00",
+      "last_seen": "2026-11-30T22:36:41.735383+00:00",
       "regional_candidate": false
     },
     {
@@ -42994,7 +43175,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.988793+00:00",
+      "last_seen": "2026-11-30T22:36:43.475350+00:00",
       "regional_candidate": false
     },
     {
@@ -43171,7 +43352,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.057270+00:00",
+      "last_seen": "2026-11-30T22:36:38.046386+00:00",
       "regional_candidate": false
     },
     {
@@ -43348,7 +43529,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.846027+00:00",
+      "last_seen": "2026-11-30T22:36:35.501927+00:00",
       "regional_candidate": false
     },
     {
@@ -43525,7 +43706,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.673611+00:00",
+      "last_seen": "2026-11-30T22:36:42.728989+00:00",
       "regional_candidate": false
     },
     {
@@ -43702,7 +43883,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.030143+00:00",
+      "last_seen": "2026-11-30T22:36:38.022611+00:00",
       "regional_candidate": false
     },
     {
@@ -43881,7 +44062,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.908047+00:00",
+      "last_seen": "2026-11-30T22:36:36.870506+00:00",
       "regional_candidate": false
     },
     {
@@ -44058,7 +44239,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.496892+00:00",
+      "last_seen": "2026-11-30T22:36:42.040684+00:00",
       "regional_candidate": false
     },
     {
@@ -44235,7 +44416,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.230021+00:00",
+      "last_seen": "2026-11-30T22:36:37.560034+00:00",
       "regional_candidate": false
     },
     {
@@ -44412,7 +44593,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.794492+00:00",
+      "last_seen": "2026-11-30T22:36:41.058393+00:00",
       "regional_candidate": false
     },
     {
@@ -44589,7 +44770,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.909024+00:00",
+      "last_seen": "2026-11-30T22:36:40.558590+00:00",
       "regional_candidate": false
     },
     {
@@ -44766,7 +44947,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.317280+00:00",
+      "last_seen": "2026-11-30T22:36:42.522176+00:00",
       "regional_candidate": false
     },
     {
@@ -44943,7 +45124,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.755880+00:00",
+      "last_seen": "2026-11-30T22:36:39.167724+00:00",
       "regional_candidate": false
     },
     {
@@ -45120,7 +45301,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.478242+00:00",
+      "last_seen": "2026-11-30T22:36:40.886137+00:00",
       "regional_candidate": false
     },
     {
@@ -45452,7 +45633,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.987391+00:00",
+      "last_seen": "2026-11-30T22:36:42.923722+00:00",
       "regional_candidate": false
     },
     {
@@ -45806,7 +45987,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.521688+00:00",
+      "last_seen": "2026-11-30T22:36:38.339348+00:00",
       "regional_candidate": false
     },
     {
@@ -45983,7 +46164,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.263702+00:00",
+      "last_seen": "2026-11-30T22:36:38.873528+00:00",
       "regional_candidate": false
     },
     {
@@ -46160,7 +46341,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.408599+00:00",
+      "last_seen": "2026-11-30T22:36:43.724166+00:00",
       "regional_candidate": false
     },
     {
@@ -46337,7 +46518,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.024442+00:00",
+      "last_seen": "2026-11-30T22:36:42.360936+00:00",
       "regional_candidate": false
     },
     {
@@ -46514,7 +46695,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.323581+00:00",
+      "last_seen": "2026-11-30T22:36:43.681185+00:00",
       "regional_candidate": false
     },
     {
@@ -46691,7 +46872,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.804405+00:00",
+      "last_seen": "2026-11-30T22:36:39.210675+00:00",
       "regional_candidate": false
     },
     {
@@ -46871,7 +47052,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.052996+00:00",
+      "last_seen": "2026-11-30T22:36:36.961415+00:00",
       "regional_candidate": true
     },
     {
@@ -47225,7 +47406,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.941403+00:00",
+      "last_seen": "2026-11-30T22:36:37.978292+00:00",
       "regional_candidate": false
     },
     {
@@ -47402,7 +47583,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.905869+00:00",
+      "last_seen": "2026-11-30T22:36:42.878719+00:00",
       "regional_candidate": false
     },
     {
@@ -47756,7 +47937,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.460702+00:00",
+      "last_seen": "2026-11-30T22:36:43.177638+00:00",
       "regional_candidate": false
     },
     {
@@ -47933,7 +48114,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.406603+00:00",
+      "last_seen": "2026-11-30T22:36:42.582180+00:00",
       "regional_candidate": false
     },
     {
@@ -48110,7 +48291,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.551650+00:00",
+      "last_seen": "2026-11-30T22:36:36.323288+00:00",
       "regional_candidate": false
     },
     {
@@ -48287,14 +48468,14 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.962218+00:00",
+      "last_seen": "2026-11-30T22:36:40.593693+00:00",
       "regional_candidate": false
     },
     {
       "district": null,
       "settlement": "Омск",
       "address": "Омск, пр-кт Мира, д. 12",
-      "price": 5000000.0,
+      "price": 4900000.0,
       "area": 40.7,
       "monthly_rent": 60000.0,
       "tenant_name": "Есть",
@@ -48340,58 +48521,58 @@
         {
           "location": "АРР",
           "source_url": "https://arrpro.ru/objects/getbyid.php?external_id=67398e1d-2ed9-4f4f-9628-534632a9d9da",
-          "value": 5000000.0
+          "value": 4900000.0
         }
       ],
       "annual_costs": {},
       "price_conflict": false,
-      "price_per_sqm": 122850.12285012285,
+      "price_per_sqm": 120393.12039312038,
       "id": "81511759f6a3783437f9",
       "verification": "review",
       "distance_km": null,
       "geo_status": "unknown",
       "finance": {
         "annual_rent": 720000.0,
-        "gross_yield": 14.399999999999999,
-        "payback_years": 6.944444444444445,
+        "gross_yield": 14.69387755102041,
+        "payback_years": 6.805555555555555,
         "net_yield": null,
         "net_payback_years": null,
         "scenarios": [
           {
             "name": "Оптимистичный",
             "income": 684000.0,
-            "payback": 7.309941520467836,
+            "payback": 7.16374269005848,
             "vacancy_months": 0,
             "expenses": 36000.0,
             "assumed": true,
-            "yield": 13.68
+            "yield": 13.959183673469388
           },
           {
             "name": "Базовый",
             "income": 588000.0,
-            "payback": 8.673469387755102,
+            "payback": 8.5,
             "vacancy_months": 1,
             "expenses": 72000.0,
             "assumed": true,
-            "yield": 11.529411764705882
+            "yield": 11.76470588235294
           },
           {
             "name": "Консервативный",
             "income": 492000.0,
-            "payback": 10.467479674796747,
+            "payback": 10.258130081300813,
             "vacancy_months": 2,
             "expenses": 108000.0,
             "assumed": true,
-            "yield": 9.553398058252426
+            "yield": 9.7483653655637
           }
         ],
         "scenario_note": "Условные оценки: простой 0/1/2 мес.; неизвестные годовые расходы заменены общим резервом 5/10/15% валовой аренды; расходы на сделку 0/2/3% цены, если неизвестны. Известные значения всегда сохраняются. Индексация и рост цены не предполагаются."
       },
-      "score": 34,
+      "score": 35,
       "score_breakdown": [
         {
           "factor": "Валовая доходность",
-          "points": 14.4,
+          "points": 14.7,
           "max": 15,
           "reason": "До 15 баллов: 1 балл за 1% годовых, валовый показатель"
         },
@@ -48451,7 +48632,7 @@
         }
       ],
       "score_version": 1,
-      "score_note": "Экспертная эвристика. Сумма факторов 34; предел для текущего статуса 39. Без координат исключён из географического рейтинга.",
+      "score_note": "Экспертная эвристика. Сумма факторов 35; предел для текущего статуса 39. Без координат исключён из географического рейтинга.",
       "first_seen": "2026-11-15T17:13:11.249127+00:00",
       "primary_price_claims": [],
       "history": [
@@ -48461,10 +48642,19 @@
           "monthly_rent": 60000.0,
           "contract_months": null,
           "indexation": null
+        },
+        {
+          "at": "2026-11-30T22:36:35.532650+00:00",
+          "event": "observed",
+          "source": "АРР",
+          "price": 4900000.0,
+          "monthly_rent": 60000.0,
+          "contract_months": null,
+          "indexation": null
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.429636+00:00",
+      "last_seen": "2026-11-30T22:36:35.532650+00:00",
       "regional_candidate": false
     },
     {
@@ -48641,7 +48831,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.599910+00:00",
+      "last_seen": "2026-11-30T22:36:39.808459+00:00",
       "regional_candidate": false
     },
     {
@@ -48820,7 +49010,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.827505+00:00",
+      "last_seen": "2026-11-30T22:36:36.825197+00:00",
       "regional_candidate": false
     },
     {
@@ -48999,7 +49189,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.613596+00:00",
+      "last_seen": "2026-11-30T22:36:37.776481+00:00",
       "regional_candidate": false
     },
     {
@@ -49353,7 +49543,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.618192+00:00",
+      "last_seen": "2026-11-30T22:36:40.401822+00:00",
       "regional_candidate": false
     },
     {
@@ -49530,7 +49720,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.067786+00:00",
+      "last_seen": "2026-11-30T22:36:41.214210+00:00",
       "regional_candidate": false
     },
     {
@@ -49707,7 +49897,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.497527+00:00",
+      "last_seen": "2026-11-30T22:36:43.191762+00:00",
       "regional_candidate": false
     },
     {
@@ -49884,7 +50074,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.385155+00:00",
+      "last_seen": "2026-11-30T22:36:41.974508+00:00",
       "regional_candidate": false
     },
     {
@@ -50061,7 +50251,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.705570+00:00",
+      "last_seen": "2026-11-30T22:36:37.225641+00:00",
       "regional_candidate": false
     },
     {
@@ -50238,7 +50428,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.752610+00:00",
+      "last_seen": "2026-11-30T22:36:37.860249+00:00",
       "regional_candidate": false
     },
     {
@@ -50415,7 +50605,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.821721+00:00",
+      "last_seen": "2026-11-30T22:36:42.245218+00:00",
       "regional_candidate": true
     },
     {
@@ -50592,7 +50782,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.586510+00:00",
+      "last_seen": "2026-11-30T22:36:37.762343+00:00",
       "regional_candidate": false
     },
     {
@@ -50772,7 +50962,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.779715+00:00",
+      "last_seen": "2026-11-30T22:36:37.875643+00:00",
       "regional_candidate": true
     },
     {
@@ -50949,7 +51139,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.526506+00:00",
+      "last_seen": "2026-11-30T22:36:40.354287+00:00",
       "regional_candidate": false
     },
     {
@@ -51303,7 +51493,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.673886+00:00",
+      "last_seen": "2026-11-30T22:36:37.806128+00:00",
       "regional_candidate": false
     },
     {
@@ -51480,7 +51670,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.356158+00:00",
+      "last_seen": "2026-11-30T22:36:43.113130+00:00",
       "regional_candidate": false
     },
     {
@@ -51657,7 +51847,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.484314+00:00",
+      "last_seen": "2026-11-30T22:36:38.319927+00:00",
       "regional_candidate": false
     },
     {
@@ -51821,7 +52011,8 @@
       ],
       "source_observations": [],
       "last_seen": "2026-11-30T13:48:13.615939+00:00",
-      "regional_candidate": true
+      "regional_candidate": true,
+      "source_fetched_at": "2026-11-30T13:48:13.615939+00:00"
     },
     {
       "district": null,
@@ -51997,7 +52188,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.025527+00:00",
+      "last_seen": "2026-11-30T22:36:43.489120+00:00",
       "regional_candidate": false
     },
     {
@@ -52174,7 +52365,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.435280+00:00",
+      "last_seen": "2026-11-30T22:36:42.009938+00:00",
       "regional_candidate": false
     },
     {
@@ -52351,7 +52542,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.962760+00:00",
+      "last_seen": "2026-11-30T22:36:42.909181+00:00",
       "regional_candidate": false
     },
     {
@@ -52528,7 +52719,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.685293+00:00",
+      "last_seen": "2026-11-30T22:36:35.990182+00:00",
       "regional_candidate": false
     },
     {
@@ -52705,7 +52896,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.409161+00:00",
+      "last_seen": "2026-11-30T22:36:41.988552+00:00",
       "regional_candidate": false
     },
     {
@@ -52882,7 +53073,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.730579+00:00",
+      "last_seen": "2026-11-30T22:36:37.240018+00:00",
       "regional_candidate": false
     },
     {
@@ -53059,7 +53250,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.218094+00:00",
+      "last_seen": "2026-11-30T22:36:38.149609+00:00",
       "regional_candidate": false
     },
     {
@@ -53236,7 +53427,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.081985+00:00",
+      "last_seen": "2026-11-30T22:36:40.651354+00:00",
       "regional_candidate": false
     },
     {
@@ -53413,7 +53604,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.909996+00:00",
+      "last_seen": "2026-11-30T22:36:43.424957+00:00",
       "regional_candidate": false
     },
     {
@@ -53595,7 +53786,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.516546+00:00",
+      "last_seen": "2026-11-30T22:36:36.304830+00:00",
       "regional_candidate": true
     },
     {
@@ -53772,7 +53963,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.879388+00:00",
+      "last_seen": "2026-11-30T22:36:42.274907+00:00",
       "regional_candidate": true
     },
     {
@@ -53958,7 +54149,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.014556+00:00",
+      "last_seen": "2026-11-30T22:36:35.847112+00:00",
       "regional_candidate": false
     },
     {
@@ -54135,7 +54326,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.008653+00:00",
+      "last_seen": "2026-11-30T22:36:40.050547+00:00",
       "regional_candidate": false
     },
     {
@@ -54296,7 +54487,8 @@
       ],
       "source_observations": [],
       "last_seen": "2026-11-25T13:05:14.187602+00:00",
-      "regional_candidate": true
+      "regional_candidate": true,
+      "source_fetched_at": "2026-11-25T13:05:14.187602+00:00"
     },
     {
       "district": "Московский",
@@ -54627,7 +54819,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.463090+00:00",
+      "last_seen": "2026-11-30T22:36:42.615167+00:00",
       "regional_candidate": false
     },
     {
@@ -54804,7 +54996,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.857230+00:00",
+      "last_seen": "2026-11-30T22:36:43.396482+00:00",
       "regional_candidate": false
     },
     {
@@ -54981,7 +55173,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.321538+00:00",
+      "last_seen": "2026-11-30T22:36:35.560958+00:00",
       "regional_candidate": false
     },
     {
@@ -55158,7 +55350,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.783510+00:00",
+      "last_seen": "2026-11-30T22:36:36.488718+00:00",
       "regional_candidate": false
     },
     {
@@ -55335,7 +55527,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.348543+00:00",
+      "last_seen": "2026-11-30T22:36:38.227261+00:00",
       "regional_candidate": false
     },
     {
@@ -55512,7 +55704,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.266447+00:00",
+      "last_seen": "2026-11-30T22:36:38.183374+00:00",
       "regional_candidate": false
     },
     {
@@ -55689,7 +55881,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.939254+00:00",
+      "last_seen": "2026-11-30T22:36:38.654495+00:00",
       "regional_candidate": false
     },
     {
@@ -55866,7 +56058,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.083000+00:00",
+      "last_seen": "2026-11-30T22:36:39.421685+00:00",
       "regional_candidate": false
     },
     {
@@ -56220,7 +56412,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.833975+00:00",
+      "last_seen": "2026-11-30T22:36:36.522123+00:00",
       "regional_candidate": false
     },
     {
@@ -56397,7 +56589,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.679126+00:00",
+      "last_seen": "2026-11-30T22:36:38.467944+00:00",
       "regional_candidate": false
     },
     {
@@ -56583,7 +56775,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.574187+00:00",
+      "last_seen": "2026-11-30T22:36:35.633245+00:00",
       "regional_candidate": false
     },
     {
@@ -56760,7 +56952,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.830482+00:00",
+      "last_seen": "2026-11-30T22:36:42.824375+00:00",
       "regional_candidate": false
     },
     {
@@ -56937,7 +57129,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.318940+00:00",
+      "last_seen": "2026-11-30T22:36:41.363344+00:00",
       "regional_candidate": false
     },
     {
@@ -57114,7 +57306,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.965516+00:00",
+      "last_seen": "2026-11-30T22:36:38.670838+00:00",
       "regional_candidate": false
     },
     {
@@ -57291,7 +57483,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.441013+00:00",
+      "last_seen": "2026-11-30T22:36:39.705059+00:00",
       "regional_candidate": false
     },
     {
@@ -57468,7 +57660,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.061208+00:00",
+      "last_seen": "2026-11-30T22:36:41.789976+00:00",
       "regional_candidate": false
     },
     {
@@ -57645,7 +57837,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.143176+00:00",
+      "last_seen": "2026-11-30T22:36:37.004769+00:00",
       "regional_candidate": false
     },
     {
@@ -57822,7 +58014,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.871600+00:00",
+      "last_seen": "2026-11-30T22:36:41.682595+00:00",
       "regional_candidate": false
     },
     {
@@ -57999,7 +58191,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.515618+00:00",
+      "last_seen": "2026-11-30T22:36:39.765423+00:00",
       "regional_candidate": false
     },
     {
@@ -58176,7 +58368,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.102639+00:00",
+      "last_seen": "2026-11-30T22:36:37.473399+00:00",
       "regional_candidate": false
     },
     {
@@ -58356,7 +58548,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.137367+00:00",
+      "last_seen": "2026-11-30T22:36:36.057842+00:00",
       "regional_candidate": true
     },
     {
@@ -58520,7 +58712,8 @@
       ],
       "source_observations": [],
       "last_seen": "2026-11-30T13:49:50.471694+00:00",
-      "regional_candidate": true
+      "regional_candidate": true,
+      "source_fetched_at": "2026-11-30T13:49:50.471694+00:00"
     },
     {
       "district": null,
@@ -58696,7 +58889,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.349298+00:00",
+      "last_seen": "2026-11-30T22:36:43.696002+00:00",
       "regional_candidate": false
     },
     {
@@ -59028,7 +59221,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.605531+00:00",
+      "last_seen": "2026-11-30T22:36:42.111476+00:00",
       "regional_candidate": false
     },
     {
@@ -59360,7 +59553,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.153635+00:00",
+      "last_seen": "2026-11-30T22:36:41.256737+00:00",
       "regional_candidate": false
     },
     {
@@ -59537,7 +59730,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.795823+00:00",
+      "last_seen": "2026-11-30T22:36:43.367365+00:00",
       "regional_candidate": false
     },
     {
@@ -59714,7 +59907,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.370763+00:00",
+      "last_seen": "2026-11-30T22:36:41.400892+00:00",
       "regional_candidate": false
     },
     {
@@ -59891,7 +60084,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.466002+00:00",
+      "last_seen": "2026-11-30T22:36:36.268696+00:00",
       "regional_candidate": false
     },
     {
@@ -60068,7 +60261,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.052592+00:00",
+      "last_seen": "2026-11-30T22:36:43.503961+00:00",
       "regional_candidate": false
     },
     {
@@ -60245,7 +60438,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.880907+00:00",
+      "last_seen": "2026-11-30T22:36:36.855955+00:00",
       "regional_candidate": false
     },
     {
@@ -60422,7 +60615,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.717309+00:00",
+      "last_seen": "2026-11-30T22:36:42.175268+00:00",
       "regional_candidate": true
     },
     {
@@ -60599,7 +60792,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.335644+00:00",
+      "last_seen": "2026-11-30T22:36:40.802975+00:00",
       "regional_candidate": false
     },
     {
@@ -60776,7 +60969,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.409076+00:00",
+      "last_seen": "2026-11-30T22:36:40.288260+00:00",
       "regional_candidate": false
     },
     {
@@ -60953,7 +61146,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.829848+00:00",
+      "last_seen": "2026-11-30T22:36:39.226609+00:00",
       "regional_candidate": false
     },
     {
@@ -61287,7 +61480,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.128415+00:00",
+      "last_seen": "2026-11-30T22:36:37.497556+00:00",
       "regional_candidate": false
     },
     {
@@ -61464,7 +61657,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.026236+00:00",
+      "last_seen": "2026-11-30T22:36:38.703771+00:00",
       "regional_candidate": false
     },
     {
@@ -61641,7 +61834,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.511925+00:00",
+      "last_seen": "2026-11-30T22:36:41.476741+00:00",
       "regional_candidate": false
     },
     {
@@ -61969,7 +62162,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.179001+00:00",
+      "last_seen": "2026-11-30T22:36:43.014903+00:00",
       "regional_candidate": false
     },
     {
@@ -62146,7 +62339,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.247577+00:00",
+      "last_seen": "2026-11-30T22:36:41.895923+00:00",
       "regional_candidate": false
     },
     {
@@ -62325,7 +62518,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.925640+00:00",
+      "last_seen": "2026-11-30T22:36:35.790455+00:00",
       "regional_candidate": false
     },
     {
@@ -62502,7 +62695,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.802470+00:00",
+      "last_seen": "2026-11-30T22:36:36.809177+00:00",
       "regional_candidate": false
     },
     {
@@ -62679,7 +62872,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.438245+00:00",
+      "last_seen": "2026-11-30T22:36:36.249958+00:00",
       "regional_candidate": false
     },
     {
@@ -62856,7 +63049,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.855583+00:00",
+      "last_seen": "2026-11-30T22:36:39.242170+00:00",
       "regional_candidate": false
     },
     {
@@ -63033,7 +63226,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.296769+00:00",
+      "last_seen": "2026-11-30T22:36:36.161133+00:00",
       "regional_candidate": false
     },
     {
@@ -63210,7 +63403,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.136317+00:00",
+      "last_seen": "2026-11-30T22:36:38.092594+00:00",
       "regional_candidate": false
     },
     {
@@ -63387,7 +63580,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.345399+00:00",
+      "last_seen": "2026-11-30T22:36:39.640679+00:00",
       "regional_candidate": false
     },
     {
@@ -63564,7 +63757,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.398110+00:00",
+      "last_seen": "2026-11-30T22:36:41.416734+00:00",
       "regional_candidate": false
     },
     {
@@ -63741,7 +63934,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.543601+00:00",
+      "last_seen": "2026-11-30T22:36:42.669509+00:00",
       "regional_candidate": false
     },
     {
@@ -63918,7 +64111,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.518206+00:00",
+      "last_seen": "2026-11-30T22:36:42.653961+00:00",
       "regional_candidate": false
     },
     {
@@ -64095,7 +64288,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.626849+00:00",
+      "last_seen": "2026-11-30T22:36:43.272962+00:00",
       "regional_candidate": false
     },
     {
@@ -64458,7 +64651,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.524318+00:00",
+      "last_seen": "2026-11-30T22:36:42.055663+00:00",
       "regional_candidate": false
     },
     {
@@ -64635,7 +64828,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.036240+00:00",
+      "last_seen": "2026-11-30T22:36:40.066038+00:00",
       "regional_candidate": false
     },
     {
@@ -64812,7 +65005,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.823060+00:00",
+      "last_seen": "2026-11-30T22:36:43.382249+00:00",
       "regional_candidate": false
     },
     {
@@ -64998,7 +65191,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.782592+00:00",
+      "last_seen": "2026-11-30T22:36:35.715905+00:00",
       "regional_candidate": false
     },
     {
@@ -65485,7 +65678,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.052252+00:00",
+      "last_seen": "2026-11-30T22:36:40.637282+00:00",
       "regional_candidate": false
     },
     {
@@ -65842,7 +66035,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.927024+00:00",
+      "last_seen": "2026-11-30T22:36:39.995912+00:00",
       "regional_candidate": true
     },
     {
@@ -66019,7 +66212,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.648439+00:00",
+      "last_seen": "2026-11-30T22:36:40.988519+00:00",
       "regional_candidate": false
     },
     {
@@ -66196,7 +66389,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.876463+00:00",
+      "last_seen": "2026-11-30T22:36:41.117997+00:00",
       "regional_candidate": false
     },
     {
@@ -66527,7 +66720,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.633416+00:00",
+      "last_seen": "2026-11-30T22:36:36.389418+00:00",
       "regional_candidate": false
     },
     {
@@ -66888,7 +67081,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.582021+00:00",
+      "last_seen": "2026-11-30T22:36:40.386973+00:00",
       "regional_candidate": false
     },
     {
@@ -67067,7 +67260,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.046510+00:00",
+      "last_seen": "2026-11-30T22:36:37.444921+00:00",
       "regional_candidate": false
     },
     {
@@ -67244,7 +67437,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.906129+00:00",
+      "last_seen": "2026-11-30T22:36:42.290437+00:00",
       "regional_candidate": true
     },
     {
@@ -67421,7 +67614,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.960352+00:00",
+      "last_seen": "2026-11-30T22:36:42.329642+00:00",
       "regional_candidate": true
     },
     {
@@ -67598,7 +67791,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.111085+00:00",
+      "last_seen": "2026-11-30T22:36:36.042971+00:00",
       "regional_candidate": false
     },
     {
@@ -67939,7 +68132,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.794772+00:00",
+      "last_seen": "2026-11-30T22:36:42.229794+00:00",
       "regional_candidate": true
     },
     {
@@ -68116,7 +68309,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.282972+00:00",
+      "last_seen": "2026-11-30T22:36:43.082882+00:00",
       "regional_candidate": false
     },
     {
@@ -68293,7 +68486,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.661034+00:00",
+      "last_seen": "2026-11-30T22:36:36.406016+00:00",
       "regional_candidate": false
     },
     {
@@ -68794,7 +68987,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.347231+00:00",
+      "last_seen": "2026-11-30T22:36:36.194567+00:00",
       "regional_candidate": false
     },
     {
@@ -68971,7 +69164,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.938240+00:00",
+      "last_seen": "2026-11-30T22:36:42.894255+00:00",
       "regional_candidate": false
     },
     {
@@ -69157,7 +69350,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.026380+00:00",
+      "last_seen": "2026-11-30T22:36:36.946721+00:00",
       "regional_candidate": false
     },
     {
@@ -69334,7 +69527,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.993992+00:00",
+      "last_seen": "2026-11-30T22:36:41.185569+00:00",
       "regional_candidate": false
     },
     {
@@ -69511,7 +69704,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.320716+00:00",
+      "last_seen": "2026-11-30T22:36:43.098649+00:00",
       "regional_candidate": false
     },
     {
@@ -69688,7 +69881,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.414184+00:00",
+      "last_seen": "2026-11-30T22:36:37.656845+00:00",
       "regional_candidate": false
     },
     {
@@ -69874,7 +70067,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.648532+00:00",
+      "last_seen": "2026-11-30T22:36:37.791044+00:00",
       "regional_candidate": false
     },
     {
@@ -70051,7 +70244,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.434039+00:00",
+      "last_seen": "2026-11-30T22:36:43.738360+00:00",
       "regional_candidate": false
     },
     {
@@ -70228,7 +70421,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.547664+00:00",
+      "last_seen": "2026-11-30T22:36:35.616209+00:00",
       "regional_candidate": false
     },
     {
@@ -70405,7 +70598,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.880622+00:00",
+      "last_seen": "2026-11-30T22:36:40.532396+00:00",
       "regional_candidate": false
     },
     {
@@ -70582,7 +70775,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.733206+00:00",
+      "last_seen": "2026-11-30T22:36:41.623171+00:00",
       "regional_candidate": false
     },
     {
@@ -70759,7 +70952,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.981248+00:00",
+      "last_seen": "2026-11-30T22:36:40.035038+00:00",
       "regional_candidate": false
     },
     {
@@ -70945,7 +71138,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.477535+00:00",
+      "last_seen": "2026-11-30T22:36:37.691452+00:00",
       "regional_candidate": false
     },
     {
@@ -71122,7 +71315,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.072777+00:00",
+      "last_seen": "2026-11-30T22:36:40.081752+00:00",
       "regional_candidate": false
     },
     {
@@ -71454,7 +71647,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.246625+00:00",
+      "last_seen": "2026-11-30T22:36:36.125602+00:00",
       "regional_candidate": false
     },
     {
@@ -71631,7 +71824,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.213566+00:00",
+      "last_seen": "2026-11-30T22:36:38.830900+00:00",
       "regional_candidate": false
     },
     {
@@ -71808,7 +72001,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.578447+00:00",
+      "last_seen": "2026-11-30T22:36:36.342858+00:00",
       "regional_candidate": false
     },
     {
@@ -71985,7 +72178,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.247248+00:00",
+      "last_seen": "2026-11-30T22:36:40.190895+00:00",
       "regional_candidate": false
     },
     {
@@ -72162,7 +72355,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.377302+00:00",
+      "last_seen": "2026-11-30T22:36:38.935087+00:00",
       "regional_candidate": false
     },
     {
@@ -72510,7 +72703,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.505178+00:00",
+      "last_seen": "2026-11-30T22:36:37.707618+00:00",
       "regional_candidate": false
     },
     {
@@ -72687,7 +72880,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.020725+00:00",
+      "last_seen": "2026-11-30T22:36:37.430161+00:00",
       "regional_candidate": false
     },
     {
@@ -72864,7 +73057,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.632961+00:00",
+      "last_seen": "2026-11-30T22:36:37.211324+00:00",
       "regional_candidate": false
     },
     {
@@ -73041,7 +73234,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.967178+00:00",
+      "last_seen": "2026-11-30T22:36:41.162845+00:00",
       "regional_candidate": false
     },
     {
@@ -73218,7 +73411,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.208405+00:00",
+      "last_seen": "2026-11-30T22:36:40.172880+00:00",
       "regional_candidate": false
     },
     {
@@ -73727,7 +73920,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.897161+00:00",
+      "last_seen": "2026-11-30T22:36:41.697124+00:00",
       "regional_candidate": false
     },
     {
@@ -73904,7 +74097,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.841771+00:00",
+      "last_seen": "2026-11-30T22:36:39.952010+00:00",
       "regional_candidate": false
     },
     {
@@ -74236,7 +74429,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.316353+00:00",
+      "last_seen": "2026-11-30T22:36:38.904355+00:00",
       "regional_candidate": false
     },
     {
@@ -74416,7 +74609,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.911396+00:00",
+      "last_seen": "2026-11-30T22:36:38.635877+00:00",
       "regional_candidate": true
     },
     {
@@ -74593,7 +74786,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.706446+00:00",
+      "last_seen": "2026-11-30T22:36:41.598025+00:00",
       "regional_candidate": false
     },
     {
@@ -74770,7 +74963,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.499429+00:00",
+      "last_seen": "2026-11-30T22:36:40.330932+00:00",
       "regional_candidate": false
     },
     {
@@ -74949,7 +75142,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.835604+00:00",
+      "last_seen": "2026-11-30T22:36:35.745548+00:00",
       "regional_candidate": false
     },
     {
@@ -75126,7 +75319,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.539302+00:00",
+      "last_seen": "2026-11-30T22:36:41.501267+00:00",
       "regional_candidate": false
     },
     {
@@ -75303,7 +75496,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.786876+00:00",
+      "last_seen": "2026-11-30T22:36:41.652935+00:00",
       "regional_candidate": false
     },
     {
@@ -75480,7 +75673,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.279025+00:00",
+      "last_seen": "2026-11-30T22:36:40.771804+00:00",
       "regional_candidate": false
     },
     {
@@ -75812,7 +76005,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.343309+00:00",
+      "last_seen": "2026-11-30T22:36:38.919761+00:00",
       "regional_candidate": false
     },
     {
@@ -75998,7 +76191,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.982172+00:00",
+      "last_seen": "2026-11-30T22:36:35.831024+00:00",
       "regional_candidate": false
     },
     {
@@ -76361,7 +76554,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.460035+00:00",
+      "last_seen": "2026-11-30T22:36:43.752949+00:00",
       "regional_candidate": false
     },
     {
@@ -76538,7 +76731,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.883781+00:00",
+      "last_seen": "2026-11-30T22:36:43.410972+00:00",
       "regional_candidate": false
     },
     {
@@ -76715,7 +76908,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.578305+00:00",
+      "last_seen": "2026-11-30T22:36:42.684719+00:00",
       "regional_candidate": false
     },
     {
@@ -76903,7 +77096,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.756503+00:00",
+      "last_seen": "2026-11-30T22:36:36.462138+00:00",
       "regional_candidate": false
     },
     {
@@ -77080,7 +77273,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.821882+00:00",
+      "last_seen": "2026-11-30T22:36:41.084079+00:00",
       "regional_candidate": false
     },
     {
@@ -77257,7 +77450,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.128145+00:00",
+      "last_seen": "2026-11-30T22:36:38.781981+00:00",
       "regional_candidate": false
     },
     {
@@ -77443,7 +77636,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.362446+00:00",
+      "last_seen": "2026-11-30T22:36:37.617028+00:00",
       "regional_candidate": false
     },
     {
@@ -77620,7 +77813,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.750351+00:00",
+      "last_seen": "2026-11-30T22:36:36.769227+00:00",
       "regional_candidate": false
     },
     {
@@ -77797,7 +77990,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:59.190546+00:00",
+      "last_seen": "2026-11-30T22:36:35.876590+00:00",
       "regional_candidate": false
     },
     {
@@ -77974,7 +78167,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.743746+00:00",
+      "last_seen": "2026-11-30T22:36:42.190057+00:00",
       "regional_candidate": true
     },
     {
@@ -78151,7 +78344,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.882550+00:00",
+      "last_seen": "2026-11-30T22:36:42.863200+00:00",
       "regional_candidate": false
     },
     {
@@ -78330,7 +78523,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.437443+00:00",
+      "last_seen": "2026-11-30T22:36:37.109878+00:00",
       "regional_candidate": false
     },
     {
@@ -78693,7 +78886,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.813248+00:00",
+      "last_seen": "2026-11-30T22:36:39.937445+00:00",
       "regional_candidate": false
     },
     {
@@ -78870,7 +79063,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.955998+00:00",
+      "last_seen": "2026-11-30T22:36:39.317267+00:00",
       "regional_candidate": false
     },
     {
@@ -79047,7 +79240,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.721849+00:00",
+      "last_seen": "2026-11-30T22:36:42.767702+00:00",
       "regional_candidate": false
     },
     {
@@ -79227,7 +79420,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.650490+00:00",
+      "last_seen": "2026-11-30T22:36:41.565903+00:00",
       "regional_candidate": true
     },
     {
@@ -79404,7 +79597,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.382471+00:00",
+      "last_seen": "2026-11-30T22:36:36.209868+00:00",
       "regional_candidate": false
     },
     {
@@ -79736,7 +79929,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.545129+00:00",
+      "last_seen": "2026-11-30T22:36:39.027793+00:00",
       "regional_candidate": false
     },
     {
@@ -80068,7 +80261,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.936829+00:00",
+      "last_seen": "2026-11-30T22:36:43.439254+00:00",
       "regional_candidate": false
     },
     {
@@ -80245,7 +80438,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.729206+00:00",
+      "last_seen": "2026-11-30T22:36:36.446743+00:00",
       "regional_candidate": false
     },
     {
@@ -80422,7 +80615,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.110079+00:00",
+      "last_seen": "2026-11-30T22:36:39.454711+00:00",
       "regional_candidate": false
     },
     {
@@ -80599,7 +80792,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.460634+00:00",
+      "last_seen": "2026-11-30T22:36:41.447801+00:00",
       "regional_candidate": false
     },
     {
@@ -80931,7 +81124,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.100713+00:00",
+      "last_seen": "2026-11-30T22:36:40.097036+00:00",
       "regional_candidate": false
     },
     {
@@ -81108,7 +81301,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.942132+00:00",
+      "last_seen": "2026-11-30T22:36:37.374072+00:00",
       "regional_candidate": false
     },
     {
@@ -81285,7 +81478,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.290975+00:00",
+      "last_seen": "2026-11-30T22:36:42.506544+00:00",
       "regional_candidate": false
     },
     {
@@ -81462,7 +81655,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.104508+00:00",
+      "last_seen": "2026-11-30T22:36:43.532617+00:00",
       "regional_candidate": false
     },
     {
@@ -81639,7 +81832,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.520730+00:00",
+      "last_seen": "2026-11-30T22:36:35.591336+00:00",
       "regional_candidate": false
     },
     {
@@ -81816,7 +82009,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.590425+00:00",
+      "last_seen": "2026-11-30T22:36:41.534889+00:00",
       "regional_candidate": false
     },
     {
@@ -81987,7 +82180,8 @@
       ],
       "source_observations": [],
       "last_seen": "2026-11-30T13:50:14.624471+00:00",
-      "regional_candidate": true
+      "regional_candidate": true,
+      "source_fetched_at": "2026-11-30T13:50:14.624471+00:00"
     },
     {
       "district": null,
@@ -82163,7 +82357,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.673470+00:00",
+      "last_seen": "2026-11-30T22:36:40.431997+00:00",
       "regional_candidate": false
     },
     {
@@ -82340,7 +82534,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.650864+00:00",
+      "last_seen": "2026-11-30T22:36:42.714420+00:00",
       "regional_candidate": false
     },
     {
@@ -82674,7 +82868,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.168899+00:00",
+      "last_seen": "2026-11-30T22:36:42.445787+00:00",
       "regional_candidate": false
     },
     {
@@ -82860,7 +83054,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:00.689389+00:00",
+      "last_seen": "2026-11-30T22:36:36.425489+00:00",
       "regional_candidate": false
     },
     {
@@ -83037,7 +83231,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.987918+00:00",
+      "last_seen": "2026-11-30T22:36:42.345468+00:00",
       "regional_candidate": false
     },
     {
@@ -83214,7 +83408,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.990878+00:00",
+      "last_seen": "2026-11-30T22:36:40.608883+00:00",
       "regional_candidate": false
     },
     {
@@ -83391,7 +83585,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.450863+00:00",
+      "last_seen": "2026-11-30T22:36:38.303690+00:00",
       "regional_candidate": false
     },
     {
@@ -83568,7 +83762,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.217960+00:00",
+      "last_seen": "2026-11-30T22:36:39.529107+00:00",
       "regional_candidate": false
     },
     {
@@ -83900,7 +84094,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.307970+00:00",
+      "last_seen": "2026-11-30T22:36:40.788664+00:00",
       "regional_candidate": false
     },
     {
@@ -84080,7 +84274,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.858959+00:00",
+      "last_seen": "2026-11-30T22:36:37.329121+00:00",
       "regional_candidate": true
     },
     {
@@ -84257,7 +84451,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.775538+00:00",
+      "last_seen": "2026-11-30T22:36:38.546566+00:00",
       "regional_candidate": false
     },
     {
@@ -84434,7 +84628,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.301946+00:00",
+      "last_seen": "2026-11-30T22:36:40.218866+00:00",
       "regional_candidate": false
     },
     {
@@ -84611,7 +84805,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.857537+00:00",
+      "last_seen": "2026-11-30T22:36:42.840464+00:00",
       "regional_candidate": false
     },
     {
@@ -84788,7 +84982,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.490881+00:00",
+      "last_seen": "2026-11-30T22:36:42.630379+00:00",
       "regional_candidate": false
     },
     {
@@ -84965,7 +85159,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.883276+00:00",
+      "last_seen": "2026-11-30T22:36:37.344788+00:00",
       "regional_candidate": false
     },
     {
@@ -85142,7 +85336,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.263773+00:00",
+      "last_seen": "2026-11-30T22:36:42.490351+00:00",
       "regional_candidate": false
     },
     {
@@ -85326,7 +85520,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.523853+00:00",
+      "last_seen": "2026-11-30T22:36:36.705411+00:00",
       "regional_candidate": false
     },
     {
@@ -85503,7 +85697,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.645034+00:00",
+      "last_seen": "2026-11-30T22:36:38.450427+00:00",
       "regional_candidate": false
     },
     {
@@ -85680,7 +85874,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.381972+00:00",
+      "last_seen": "2026-11-30T22:36:35.575875+00:00",
       "regional_candidate": false
     },
     {
@@ -85857,7 +86051,186 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.401740+00:00",
+      "last_seen": "2026-11-30T22:36:38.270608+00:00",
+      "regional_candidate": false
+    },
+    {
+      "district": null,
+      "settlement": "Ижевск",
+      "address": "Ижевск, ул Холмогорова, д. 33",
+      "price": 30000000.0,
+      "area": 436.6,
+      "monthly_rent": 300000.0,
+      "tenant_name": "Чижик",
+      "tenant_type": "Продуктовый магазин",
+      "active_tenant": null,
+      "payments_confirmed": null,
+      "contract": null,
+      "contract_months": null,
+      "indexation": null,
+      "condition": null,
+      "floor": null,
+      "separate_entrance": null,
+      "wet_point": null,
+      "ventilation": null,
+      "power": null,
+      "repair": null,
+      "communications": null,
+      "legal_clear": null,
+      "traffic": null,
+      "tenant_tenure_months": null,
+      "termination_terms": null,
+      "closure_risk": null,
+      "location_dependency": null,
+      "coordinates": null,
+      "coordinate_source": null,
+      "geo_accuracy": null,
+      "published_at": null,
+      "transaction_costs": null,
+      "vacancy_months": null,
+      "verification_evidence": null,
+      "title": "Продажа ГАБ с Чижиком, окупаемость 8.3 лет",
+      "sources": [
+        {
+          "name": "АРР",
+          "url": "https://arrpro.ru/objects/getbyid.php?external_id=7ce791ae-d88f-4a36-8715-e8092207ffb1"
+        }
+      ],
+      "description": "Объект из публичной витрины арендного бизнеса АРР. Цена, площадь и аренда — заявления источника. Платежи и договор независимо не проверены.",
+      "photos": [
+        "https://cdn-1.arrpro.ru/resize_cache/3892468/2c107a00918f3abd1df8e303f56adfc3/iblock/f4e/f4e5fccc8906d9f997bd4172ff840081/1f9343472615bb8c4f9e127295aa7ab1.jpg"
+      ],
+      "price_claims": [
+        {
+          "location": "АРР",
+          "source_url": "https://arrpro.ru/objects/getbyid.php?external_id=7ce791ae-d88f-4a36-8715-e8092207ffb1",
+          "value": 30000000.0
+        }
+      ],
+      "annual_costs": {},
+      "price_conflict": false,
+      "price_per_sqm": 68712.78057718735,
+      "id": "e3d1f6fc45bb9d00378e",
+      "verification": "review",
+      "distance_km": null,
+      "geo_status": "unknown",
+      "finance": {
+        "annual_rent": 3600000.0,
+        "gross_yield": 12.0,
+        "payback_years": 8.333333333333334,
+        "net_yield": null,
+        "net_payback_years": null,
+        "scenarios": [
+          {
+            "name": "Оптимистичный",
+            "income": 3420000.0,
+            "payback": 8.771929824561404,
+            "vacancy_months": 0,
+            "expenses": 180000.0,
+            "assumed": true,
+            "yield": 11.4
+          },
+          {
+            "name": "Базовый",
+            "income": 2940000.0,
+            "payback": 10.408163265306122,
+            "vacancy_months": 1,
+            "expenses": 360000.0,
+            "assumed": true,
+            "yield": 9.607843137254903
+          },
+          {
+            "name": "Консервативный",
+            "income": 2460000.0,
+            "payback": 12.560975609756097,
+            "vacancy_months": 2,
+            "expenses": 540000.0,
+            "assumed": true,
+            "yield": 7.961165048543689
+          }
+        ],
+        "scenario_note": "Условные оценки: простой 0/1/2 мес.; неизвестные годовые расходы заменены общим резервом 5/10/15% валовой аренды; расходы на сделку 0/2/3% цены, если неизвестны. Известные значения всегда сохраняются. Индексация и рост цены не предполагаются."
+      },
+      "score": 32,
+      "score_breakdown": [
+        {
+          "factor": "Валовая доходность",
+          "points": 12.0,
+          "max": 15,
+          "reason": "До 15 баллов: 1 балл за 1% годовых, валовый показатель"
+        },
+        {
+          "factor": "Простая окупаемость",
+          "points": 15,
+          "max": 15,
+          "reason": "15 до 9 лет; 12 до 10; 6 до 12"
+        },
+        {
+          "factor": "Надёжность аренды",
+          "points": 0,
+          "max": 15,
+          "reason": "Нужны подтверждённые платежи и действующий арендатор; бренд ПВЗ не гарантирует надёжность оператора"
+        },
+        {
+          "factor": "Договор",
+          "points": 0,
+          "max": 10,
+          "reason": "10 за подтверждённый срок от 36 месяцев; иначе 5 за договор"
+        },
+        {
+          "factor": "Индексация",
+          "points": 0,
+          "max": 5,
+          "reason": "Только подтверждённая ежегодная индексация"
+        },
+        {
+          "factor": "Расположение",
+          "points": 0,
+          "max": 5,
+          "reason": "Подтверждённый трафик / жилой массив"
+        },
+        {
+          "factor": "Расстояние",
+          "points": 0,
+          "max": 10,
+          "reason": "10 до 30 км; 7 до 100; 3 до 200"
+        },
+        {
+          "factor": "Состояние",
+          "points": 0,
+          "max": 5,
+          "reason": "По 1 баллу за пять подтверждённых характеристик"
+        },
+        {
+          "factor": "Полнота данных",
+          "points": 5,
+          "max": 10,
+          "reason": "По 1 баллу за каждое из 10 основных полей"
+        },
+        {
+          "factor": "Цена относительно рынка",
+          "points": 0,
+          "max": 10,
+          "reason": "Нет проверенной сопоставимой выборки — баллы не начисляются"
+        }
+      ],
+      "score_version": 1,
+      "score_note": "Экспертная эвристика. Сумма факторов 32; предел для текущего статуса 39. Без координат исключён из географического рейтинга.",
+      "first_seen": "2026-11-30T22:36:35.518501+00:00",
+      "primary_price_claims": [],
+      "history": [
+        {
+          "at": "2026-11-30T22:36:35.518501+00:00",
+          "event": "observed",
+          "source": "АРР",
+          "price": 30000000.0,
+          "monthly_rent": 300000.0,
+          "contract_months": null,
+          "indexation": null
+        }
+      ],
+      "source_observations": [],
+      "last_seen": "2026-11-30T22:36:35.518501+00:00",
       "regional_candidate": false
     },
     {
@@ -86034,7 +86407,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.251498+00:00",
+      "last_seen": "2026-11-30T22:36:40.747828+00:00",
       "regional_candidate": false
     },
     {
@@ -86211,7 +86584,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.181024+00:00",
+      "last_seen": "2026-11-30T22:36:37.530763+00:00",
       "regional_candidate": false
     },
     {
@@ -86388,7 +86761,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.940136+00:00",
+      "last_seen": "2026-11-30T22:36:41.148033+00:00",
       "regional_candidate": false
     },
     {
@@ -86565,7 +86938,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.642325+00:00",
+      "last_seen": "2026-11-30T22:36:39.101428+00:00",
       "regional_candidate": false
     },
     {
@@ -86742,7 +87115,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.932929+00:00",
+      "last_seen": "2026-11-30T22:36:42.305963+00:00",
       "regional_candidate": true
     },
     {
@@ -86919,7 +87292,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.995313+00:00",
+      "last_seen": "2026-11-30T22:36:37.413753+00:00",
       "regional_candidate": false
     },
     {
@@ -87096,7 +87469,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.738431+00:00",
+      "last_seen": "2026-11-30T22:36:39.887481+00:00",
       "regional_candidate": false
     },
     {
@@ -87273,7 +87646,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.265160+00:00",
+      "last_seen": "2026-11-30T22:36:37.577172+00:00",
       "regional_candidate": false
     },
     {
@@ -87450,7 +87823,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.224342+00:00",
+      "last_seen": "2026-11-30T22:36:40.733128+00:00",
       "regional_candidate": false
     },
     {
@@ -87634,7 +88007,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.839231+00:00",
+      "last_seen": "2026-11-30T22:36:37.906252+00:00",
       "regional_candidate": false
     },
     {
@@ -87968,7 +88341,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.462291+00:00",
+      "last_seen": "2026-11-30T22:36:42.026307+00:00",
       "regional_candidate": false
     },
     {
@@ -88145,7 +88518,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.913020+00:00",
+      "last_seen": "2026-11-30T22:36:41.133031+00:00",
       "regional_candidate": false
     },
     {
@@ -88322,7 +88695,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.865072+00:00",
+      "last_seen": "2026-11-30T22:36:37.922348+00:00",
       "regional_candidate": false
     },
     {
@@ -88499,7 +88872,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.968245+00:00",
+      "last_seen": "2026-11-30T22:36:37.993967+00:00",
       "regional_candidate": false
     },
     {
@@ -88676,7 +89049,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.850477+00:00",
+      "last_seen": "2026-11-30T22:36:41.102258+00:00",
       "regional_candidate": false
     },
     {
@@ -88853,7 +89226,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.271944+00:00",
+      "last_seen": "2026-11-30T22:36:41.919327+00:00",
       "regional_candidate": true
     },
     {
@@ -89030,7 +89403,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.382915+00:00",
+      "last_seen": "2026-11-30T22:36:40.273597+00:00",
       "regional_candidate": false
     },
     {
@@ -89207,7 +89580,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.769510+00:00",
+      "last_seen": "2026-11-30T22:36:42.204848+00:00",
       "regional_candidate": true
     },
     {
@@ -89384,7 +89757,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.554589+00:00",
+      "last_seen": "2026-11-30T22:36:40.371718+00:00",
       "regional_candidate": false
     },
     {
@@ -89561,7 +89934,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.297607+00:00",
+      "last_seen": "2026-11-30T22:36:43.652139+00:00",
       "regional_candidate": false
     },
     {
@@ -89738,7 +90111,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.763661+00:00",
+      "last_seen": "2026-11-30T22:36:39.902127+00:00",
       "regional_candidate": false
     },
     {
@@ -89924,7 +90297,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.659493+00:00",
+      "last_seen": "2026-11-30T22:36:35.674636+00:00",
       "regional_candidate": false
     },
     {
@@ -90101,7 +90474,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.493299+00:00",
+      "last_seen": "2026-11-30T22:36:37.196035+00:00",
       "regional_candidate": false
     },
     {
@@ -90280,7 +90653,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.970084+00:00",
+      "last_seen": "2026-11-30T22:36:36.903826+00:00",
       "regional_candidate": false
     },
     {
@@ -90457,7 +90830,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:13.245391+00:00",
+      "last_seen": "2026-11-30T22:36:43.611614+00:00",
       "regional_candidate": false
     },
     {
@@ -90634,7 +91007,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.257542+00:00",
+      "last_seen": "2026-11-30T22:36:43.067071+00:00",
       "regional_candidate": false
     },
     {
@@ -90811,7 +91184,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:04.375697+00:00",
+      "last_seen": "2026-11-30T22:36:38.242875+00:00",
       "regional_candidate": false
     },
     {
@@ -90988,7 +91361,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.714980+00:00",
+      "last_seen": "2026-11-30T22:36:43.315261+00:00",
       "regional_candidate": false
     },
     {
@@ -91165,7 +91538,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:11.748455+00:00",
+      "last_seen": "2026-11-30T22:36:42.783650+00:00",
       "regional_candidate": false
     },
     {
@@ -91499,7 +91872,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:03.154766+00:00",
+      "last_seen": "2026-11-30T22:36:37.514876+00:00",
       "regional_candidate": false
     },
     {
@@ -91676,7 +92049,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.742518+00:00",
+      "last_seen": "2026-11-30T22:36:43.330040+00:00",
       "regional_candidate": false
     },
     {
@@ -91853,7 +92226,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.576292+00:00",
+      "last_seen": "2026-11-30T22:36:43.233381+00:00",
       "regional_candidate": false
     },
     {
@@ -92026,7 +92399,8 @@
       ],
       "source_observations": [],
       "last_seen": "2026-11-30T13:48:01.639420+00:00",
-      "regional_candidate": true
+      "regional_candidate": true,
+      "source_fetched_at": "2026-11-30T13:48:01.639420+00:00"
     },
     {
       "district": null,
@@ -92202,7 +92576,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.291882+00:00",
+      "last_seen": "2026-11-30T22:36:41.347437+00:00",
       "regional_candidate": false
     },
     {
@@ -92379,7 +92753,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:12.206127+00:00",
+      "last_seen": "2026-11-30T22:36:43.029626+00:00",
       "regional_candidate": false
     },
     {
@@ -92556,7 +92930,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.245988+00:00",
+      "last_seen": "2026-11-30T22:36:39.552715+00:00",
       "regional_candidate": false
     },
     {
@@ -92733,7 +93107,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:46:58.686923+00:00",
+      "last_seen": "2026-11-30T22:36:35.690661+00:00",
       "regional_candidate": false
     },
     {
@@ -92919,7 +93293,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.787530+00:00",
+      "last_seen": "2026-11-30T22:36:37.271729+00:00",
       "regional_candidate": false
     },
     {
@@ -93096,7 +93470,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.228795+00:00",
+      "last_seen": "2026-11-30T22:36:41.316979+00:00",
       "regional_candidate": false
     },
     {
@@ -93273,7 +93647,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:06.034032+00:00",
+      "last_seen": "2026-11-30T22:36:39.368238+00:00",
       "regional_candidate": false
     },
     {
@@ -93468,7 +93842,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.854236+00:00",
+      "last_seen": "2026-11-30T22:36:36.841040+00:00",
       "regional_candidate": false
     },
     {
@@ -93645,7 +94019,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.153460+00:00",
+      "last_seen": "2026-11-30T22:36:40.136881+00:00",
       "regional_candidate": false
     },
     {
@@ -93822,7 +94196,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.355276+00:00",
+      "last_seen": "2026-11-30T22:36:40.257443+00:00",
       "regional_candidate": false
     },
     {
@@ -93999,7 +94373,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:08.507019+00:00",
+      "last_seen": "2026-11-30T22:36:40.905289+00:00",
       "regional_candidate": false
     },
     {
@@ -94176,7 +94550,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.704462+00:00",
+      "last_seen": "2026-11-30T22:36:39.134122+00:00",
       "regional_candidate": false
     },
     {
@@ -94517,7 +94891,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.668812+00:00",
+      "last_seen": "2026-11-30T22:36:39.118294+00:00",
       "regional_candidate": false
     },
     {
@@ -94694,7 +95068,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:07.471795+00:00",
+      "last_seen": "2026-11-30T22:36:40.316655+00:00",
       "regional_candidate": false
     },
     {
@@ -94871,7 +95245,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.457639+00:00",
+      "last_seen": "2026-11-30T22:36:38.978952+00:00",
       "regional_candidate": false
     },
     {
@@ -95048,7 +95422,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:02.116534+00:00",
+      "last_seen": "2026-11-30T22:36:36.990663+00:00",
       "regional_candidate": false
     },
     {
@@ -95225,7 +95599,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:10.578228+00:00",
+      "last_seen": "2026-11-30T22:36:42.088390+00:00",
       "regional_candidate": false
     },
     {
@@ -95413,7 +95787,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:01.998379+00:00",
+      "last_seen": "2026-11-30T22:36:36.930560+00:00",
       "regional_candidate": false
     },
     {
@@ -95590,7 +95964,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:05.511116+00:00",
+      "last_seen": "2026-11-30T22:36:39.012575+00:00",
       "regional_candidate": false
     },
     {
@@ -95767,7 +96141,7 @@
         }
       ],
       "source_observations": [],
-      "last_seen": "2026-11-30T13:47:09.679016+00:00",
+      "last_seen": "2026-11-30T22:36:41.582416+00:00",
       "regional_candidate": false
     },
     {
@@ -95937,7 +96311,8 @@
       ],
       "source_observations": [],
       "last_seen": "2026-11-30T13:50:02.782336+00:00",
-      "regional_candidate": true
+      "regional_candidate": true,
+      "source_fetched_at": "2026-11-30T13:50:02.782336+00:00"
     },
     {
       "district": "Советский",
@@ -96100,15 +96475,15 @@
       "name": "АРР",
       "excluded_count": 0,
       "invalid_count": 0,
-      "live_count": 481,
+      "live_count": 483,
       "imported_count": 0,
       "status": "ok",
-      "count": 481,
+      "count": 483,
       "message": "Публичная общероссийская витрина, вся доступная пагинация (защитный предел 80 страниц). Охват ограничен этим источником. Данные продавцов требуют проверки.",
       "processed_this_run": true,
       "checked_this_run": true,
-      "checked_at": "2026-11-30T13:41:00.055583+00:00",
-      "last_success_at": "2026-11-30T13:41:00.055583+00:00"
+      "checked_at": "2026-11-30T22:30:37.121133+00:00",
+      "last_success_at": "2026-11-30T22:30:37.121133+00:00"
     },
     {
       "name": "Авито",
@@ -96121,7 +96496,7 @@
       "message": "Client error '404 Not Found' for url 'https://www.avito.ru/respublika_tatarstan/kommercheskaya_nedvizhimost'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
       "processed_this_run": true,
       "checked_this_run": true,
-      "checked_at": "2026-11-30T13:47:13.461690+00:00",
+      "checked_at": "2026-11-30T22:36:43.754175+00:00",
       "last_success_at": null
     },
     {
@@ -96135,7 +96510,7 @@
       "message": "ЦИАН: не найдена структура коммерческой выдачи; прежние записи сохранены",
       "processed_this_run": true,
       "checked_this_run": true,
-      "checked_at": "2026-11-30T13:47:13.738231+00:00",
+      "checked_at": "2026-11-30T22:36:44.139336+00:00",
       "last_success_at": "2026-11-19T11:46:12.557883+00:00"
     },
     {
@@ -96149,27 +96524,27 @@
       "message": "HTTP 401: доступ ограничен; запросы источника остановлены",
       "processed_this_run": true,
       "checked_this_run": true,
-      "checked_at": "2026-11-30T13:47:16.533388+00:00",
+      "checked_at": "2026-11-30T22:36:45.585839+00:00",
       "last_success_at": null
     },
     {
       "name": "РБН",
-      "excluded_count": 10,
+      "excluded_count": 0,
       "invalid_count": 0,
-      "live_count": 7,
+      "live_count": 0,
       "imported_count": 0,
-      "status": "ok",
-      "count": 7,
-      "message": "Публичная витрина РБН по Казани и окрестностям. Только описания с признаками аренды. Заявленная окупаемость не используется для восстановления МАП.",
+      "status": "error",
+      "count": 0,
+      "message": "_ssl.c:1001: The handshake operation timed out",
       "processed_this_run": true,
       "checked_this_run": true,
-      "checked_at": "2026-11-30T13:47:16.758704+00:00",
+      "checked_at": "2026-11-30T22:36:46.004088+00:00",
       "last_success_at": "2026-11-30T13:47:16.758704+00:00"
     }
   ],
   "coverage": {
     "pages": 33,
-    "records": 481,
+    "records": 483,
     "complete": true,
     "next_url": null
   }
